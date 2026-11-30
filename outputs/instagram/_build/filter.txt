@@ -1,0 +1,15 @@
+[0:v]scale=1278:2272:flags=lanczos,crop=w='1278/(1+0.18*min(n/128,1))':h='2272/(1+0.18*min(n/128,1))':x='(in_w-out_w)/2':y='(in_h-out_h)/2',scale=1080:1920:flags=lanczos,setsar=1,fps=30,format=yuv420p,trim=duration=4.3,setpts=PTS-STARTPTS[kb0];
+[kb0][6:v]overlay=0:0:format=auto:eof_action=repeat:shortest=1,format=yuv420p,setsar=1,fps=30,setpts=PTS-STARTPTS[v0];
+[1:v]scale=1728:3072:flags=lanczos,crop=1080:1920:x='(in_w-1080)*min(n/188,1)':y='(in_h-1920)/2',setsar=1,fps=30,format=yuv420p,trim=duration=6.3,setpts=PTS-STARTPTS[kb1];
+[kb1][7:v]overlay=0:0:format=auto:eof_action=repeat:shortest=1,format=yuv420p,setsar=1,fps=30,setpts=PTS-STARTPTS[v1];
+[2:v]scale=1278:2272:flags=lanczos,crop=w='1278/(1+0.10*min(n/218,1))':h='2272/(1+0.10*min(n/218,1))':x='(in_w-out_w)/2':y='(in_h-out_h)/2',scale=1080:1920:flags=lanczos,setsar=1,fps=30,format=yuv420p,trim=duration=7.3,setpts=PTS-STARTPTS[kb2];
+[kb2][8:v]overlay=0:0:format=auto:eof_action=repeat:shortest=1,format=yuv420p,setsar=1,fps=30,setpts=PTS-STARTPTS[v2];
+[3:v]scale=1278:2272:flags=lanczos,crop=w='1278/(1+0.08*min(n/218,1))':h='2272/(1+0.08*min(n/218,1))':x='(in_w-out_w)/2':y='(in_h-out_h)/2',scale=1080:1920:flags=lanczos,setsar=1,fps=30,format=yuv420p,trim=duration=7.3,setpts=PTS-STARTPTS[kb3];
+[kb3][9:v]overlay=0:0:format=auto:eof_action=repeat:shortest=1,format=yuv420p,setsar=1,fps=30,setpts=PTS-STARTPTS[v3];
+[4:v]scale=1278:2272:flags=lanczos,crop=w='1278/(1+0.08*min(n/120,1))':h='2272/(1+0.08*min(n/120,1))':x='(in_w-out_w)/2':y='(in_h-out_h)/2',scale=1080:1920:flags=lanczos,setsar=1,fps=30,format=yuv420p,trim=duration=6,setpts=PTS-STARTPTS[kb4];
+[kb4][10:v]overlay=0:0:format=auto:eof_action=repeat:shortest=1,format=yuv420p,setsar=1,fps=30,setpts=PTS-STARTPTS[v4];
+[v0][v1]xfade=transition=fade:duration=0.3:offset=4[x1];
+[x1][v2]xfade=transition=fade:duration=0.3:offset=10[x2];
+[x2][v3]xfade=transition=fade:duration=0.3:offset=17[x3];
+[x3][v4]xfade=transition=fade:duration=0.3:offset=24,format=yuv420p,fps=30,setsar=1[vout];
+[5:a]atrim=start=1.15:end=31.15,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.3,afade=t=out:st=29:d=1,volume=-3dB,alimiter=limit=0.89:level=0,aresample=48000,aformat=sample_fmts=fltp:sample_rates=48000:channel_layouts=stereo[aout]

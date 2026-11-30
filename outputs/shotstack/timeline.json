@@ -1,0 +1,338 @@
+{
+  "timeline": {
+    "background": "#111111",
+    "fonts": [
+      {
+        "src": "https://fonts.gstatic.com/s/notosanskr/v40/PbyxFmXiEBPT4ITbgNA5Cgms3VYcOA-vvnIzzg01eLQ.ttf"
+      }
+    ],
+    "tracks": [
+      {
+        "clips": [
+          {
+            "asset": {
+              "type": "rich-text",
+              "text": "everyday favorite.",
+              "font": {
+                "family": "PbyxFmXiEBPT4ITbgNA5Cgms3VYcOA-vvnIzzg01eLQ",
+                "size": 64,
+                "weight": "700",
+                "color": "#ffffff"
+              },
+              "align": { "horizontal": "center", "vertical": "middle" },
+              "shadow": { "offsetX": 0, "offsetY": 4, "blur": 16, "color": "#000000", "opacity": 0.55 },
+              "animation": { "preset": "fadeIn", "duration": 0.55 }
+            },
+            "start": 0,
+            "length": 4,
+            "position": "center",
+            "width": 960,
+            "height": 140,
+            "offset": { "x": 0, "y": -0.045 }
+          },
+          {
+            "asset": {
+              "type": "rich-text",
+              "text": "모를 때",
+              "font": {
+                "family": "PbyxFmXiEBPT4ITbgNA5Cgms3VYcOA-vvnIzzg01eLQ",
+                "size": 58,
+                "weight": "700",
+                "color": "#ffffff"
+              },
+              "align": { "horizontal": "center", "vertical": "middle" },
+              "shadow": { "offsetX": 0, "offsetY": 4, "blur": 16, "color": "#000000", "opacity": 0.55 },
+              "animation": { "preset": "slideIn", "duration": 0.6, "style": "word", "direction": "up" }
+            },
+            "start": 4,
+            "length": 6,
+            "position": "center",
+            "width": 960,
+            "height": 140,
+            "offset": { "x": 0, "y": -0.045 }
+          },
+          {
+            "asset": {
+              "type": "rich-text",
+              "text": "취향의 발견.",
+              "font": {
+                "family": "PbyxFmXiEBPT4ITbgNA5Cgms3VYcOA-vvnIzzg01eLQ",
+                "size": 60,
+                "weight": "700",
+                "color": "#ffffff"
+              },
+              "align": { "horizontal": "center", "vertical": "middle" },
+              "shadow": { "offsetX": 0, "offsetY": 4, "blur": 16, "color": "#000000", "opacity": 0.55 },
+              "animation": { "preset": "ascend", "duration": 0.7, "direction": "up" }
+            },
+            "start": 10,
+            "length": 7,
+            "position": "center",
+            "width": 960,
+            "height": 140,
+            "offset": { "x": 0, "y": -0.045 }
+          },
+          {
+            "asset": {
+              "type": "rich-text",
+              "text": "DISCOVER YOUR STYLE",
+              "font": {
+                "family": "PbyxFmXiEBPT4ITbgNA5Cgms3VYcOA-vvnIzzg01eLQ",
+                "size": 58,
+                "weight": "700",
+                "color": "#ffffff"
+              },
+              "style": { "letterSpacing": 1 },
+              "align": { "horizontal": "center", "vertical": "middle" },
+              "shadow": { "offsetX": 0, "offsetY": 4, "blur": 16, "color": "#000000", "opacity": 0.55 },
+              "animation": { "preset": "shift", "duration": 0.7, "style": "word", "direction": "up" }
+            },
+            "start": 17,
+            "length": 7,
+            "position": "center",
+            "width": 980,
+            "height": 150,
+            "offset": { "x": 0, "y": -0.04 }
+          },
+          {
+            "asset": {
+              "type": "rich-text",
+              "text": "growthshop-psj.netlify.app",
+              "font": {
+                "family": "PbyxFmXiEBPT4ITbgNA5Cgms3VYcOA-vvnIzzg01eLQ",
+                "size": 34,
+                "weight": "700",
+                "color": "#ffffff"
+              },
+              "align": { "horizontal": "center", "vertical": "middle" },
+              "shadow": { "offsetX": 0, "offsetY": 3, "blur": 12, "color": "#000000", "opacity": 0.5 },
+              "animation": { "preset": "fadeIn", "duration": 0.6 }
+            },
+            "start": 24,
+            "length": 6,
+            "position": "center",
+            "width": 980,
+            "height": 100,
+            "offset": { "x": 0, "y": -0.05 }
+          }
+        ]
+      },
+      {
+        "clips": [
+          {
+            "asset": {
+              "type": "rich-text",
+              "text": "Find your",
+              "font": {
+                "family": "PbyxFmXiEBPT4ITbgNA5Cgms3VYcOA-vvnIzzg01eLQ",
+                "size": 58,
+                "weight": "700",
+                "color": "#ffffff"
+              },
+              "align": { "horizontal": "center", "vertical": "middle" },
+              "shadow": { "offsetX": 0, "offsetY": 4, "blur": 16, "color": "#000000", "opacity": 0.55 },
+              "animation": { "preset": "fadeIn", "duration": 0.5 }
+            },
+            "start": 0,
+            "length": 4,
+            "position": "center",
+            "width": 960,
+            "height": 130,
+            "offset": { "x": 0, "y": 0.04 }
+          },
+          {
+            "asset": {
+              "type": "rich-text",
+              "text": "어디부터 봐야 할지",
+              "font": {
+                "family": "PbyxFmXiEBPT4ITbgNA5Cgms3VYcOA-vvnIzzg01eLQ",
+                "size": 52,
+                "weight": "700",
+                "color": "#ffffff"
+              },
+              "align": { "horizontal": "center", "vertical": "middle" },
+              "shadow": { "offsetX": 0, "offsetY": 4, "blur": 16, "color": "#000000", "opacity": 0.55 },
+              "animation": { "preset": "slideIn", "duration": 0.6, "style": "word", "direction": "up" }
+            },
+            "start": 4,
+            "length": 6,
+            "position": "center",
+            "width": 980,
+            "height": 140,
+            "offset": { "x": 0, "y": 0.04 }
+          },
+          {
+            "asset": {
+              "type": "rich-text",
+              "text": "당신의 일상에 영감을 더하는",
+              "font": {
+                "family": "PbyxFmXiEBPT4ITbgNA5Cgms3VYcOA-vvnIzzg01eLQ",
+                "size": 44,
+                "weight": "700",
+                "color": "#ffffff"
+              },
+              "align": { "horizontal": "center", "vertical": "middle" },
+              "shadow": { "offsetX": 0, "offsetY": 4, "blur": 16, "color": "#000000", "opacity": 0.55 },
+              "animation": { "preset": "ascend", "duration": 0.7, "direction": "up" }
+            },
+            "start": 10,
+            "length": 7,
+            "position": "center",
+            "width": 1000,
+            "height": 140,
+            "offset": { "x": 0, "y": 0.045 }
+          },
+          {
+            "asset": {
+              "type": "rich-text",
+              "text": "CURATED COLLECTION",
+              "font": {
+                "family": "PbyxFmXiEBPT4ITbgNA5Cgms3VYcOA-vvnIzzg01eLQ",
+                "size": 34,
+                "weight": "700",
+                "color": "#ffffff"
+              },
+              "style": { "letterSpacing": 3 },
+              "align": { "horizontal": "center", "vertical": "middle" },
+              "shadow": { "offsetX": 0, "offsetY": 3, "blur": 12, "color": "#000000", "opacity": 0.5 },
+              "animation": { "preset": "fadeIn", "duration": 0.45 }
+            },
+            "start": 17,
+            "length": 7,
+            "position": "center",
+            "width": 980,
+            "height": 100,
+            "offset": { "x": 0, "y": 0.055 }
+          },
+          {
+            "asset": {
+              "type": "rich-text",
+              "text": "GrowthShop",
+              "font": {
+                "family": "PbyxFmXiEBPT4ITbgNA5Cgms3VYcOA-vvnIzzg01eLQ",
+                "size": 72,
+                "weight": "700",
+                "color": "#ffffff"
+              },
+              "align": { "horizontal": "center", "vertical": "middle" },
+              "shadow": { "offsetX": 0, "offsetY": 4, "blur": 16, "color": "#000000", "opacity": 0.55 },
+              "animation": { "preset": "fadeIn", "duration": 0.5 }
+            },
+            "start": 24,
+            "length": 6,
+            "position": "center",
+            "width": 960,
+            "height": 150,
+            "offset": { "x": 0, "y": 0.035 }
+          }
+        ]
+      },
+      {
+        "clips": [
+          {
+            "asset": {
+              "type": "image",
+              "src": "https://shotstack-ingest-api-stage-sources.s3.ap-southeast-2.amazonaws.com/2jrq9gu6gx/zzz01m8j-v6k8k-w85zd-wv034-4sdz4a/source.png"
+            },
+            "start": 24,
+            "length": 6,
+            "fit": "crop",
+            "transition": { "in": "fadeFast" },
+            "scale": [
+              {
+                "from": 1,
+                "to": 1.08,
+                "start": 0,
+                "length": 4,
+                "interpolation": "bezier",
+                "easing": "easeOutCubic"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "clips": [
+          {
+            "asset": {
+              "type": "image",
+              "src": "https://shotstack-ingest-api-stage-sources.s3.ap-southeast-2.amazonaws.com/2jrq9gu6gx/zzz01m8j-v6kdj-bjsax-vz2y2-dhh9vv/source.png"
+            },
+            "start": 17,
+            "length": 7.5,
+            "fit": "crop",
+            "effect": "zoomInSlow",
+            "transition": { "in": "fadeFast" }
+          }
+        ]
+      },
+      {
+        "clips": [
+          {
+            "asset": {
+              "type": "image",
+              "src": "https://shotstack-ingest-api-stage-sources.s3.ap-southeast-2.amazonaws.com/2jrq9gu6gx/zzz01m8j-v6jcf-sd4z8-8cxaq-kdgctm/source.png"
+            },
+            "start": 10,
+            "length": 7.5,
+            "fit": "crop",
+            "effect": "zoomInSlow",
+            "transition": { "in": "fadeFast" }
+          }
+        ]
+      },
+      {
+        "clips": [
+          {
+            "asset": {
+              "type": "image",
+              "src": "https://shotstack-ingest-api-stage-sources.s3.ap-southeast-2.amazonaws.com/2jrq9gu6gx/zzz01m8j-v6j98-nkry0-a4rzm-fhs2hm/source.png"
+            },
+            "start": 4,
+            "length": 6.5,
+            "fit": "crop",
+            "effect": "slideRightSlow",
+            "transition": { "in": "fadeFast" }
+          }
+        ]
+      },
+      {
+        "clips": [
+          {
+            "asset": {
+              "type": "image",
+              "src": "https://shotstack-ingest-api-stage-sources.s3.ap-southeast-2.amazonaws.com/2jrq9gu6gx/zzz01m8j-v6j6w-r38bs-arndr-7jsj70/source.png"
+            },
+            "start": 0,
+            "length": 4.5,
+            "fit": "crop",
+            "effect": "zoomIn"
+          }
+        ]
+      },
+      {
+        "clips": [
+          {
+            "asset": {
+              "type": "audio",
+              "src": "https://shotstack-ingest-api-stage-sources.s3.ap-southeast-2.amazonaws.com/2jrq9gu6gx/zzz01m8j-v6kbh-y7d3c-qqsjk-jsetyb/source.mp3",
+              "trim": 1.15,
+              "volume": [
+                { "from": 0, "to": 0.7, "start": 0, "length": 0.3, "interpolation": "linear" },
+                { "from": 0.7, "to": 0, "start": 29, "length": 1, "interpolation": "linear" }
+              ]
+            },
+            "start": 0,
+            "length": 30
+          }
+        ]
+      }
+    ]
+  },
+  "output": {
+    "format": "mp4",
+    "fps": 30,
+    "size": { "width": 1080, "height": 1920 },
+    "quality": "high"
+  }
+}

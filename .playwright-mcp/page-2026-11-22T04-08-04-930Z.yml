@@ -1,0 +1,497 @@
+- generic [ref=f7e2]:
+  - generic [ref=f7e3]:
+    - generic [ref=f7e6]:
+      - generic [ref=f7e8]:
+        - generic [ref=f7e10]:
+          - heading "GrowthShop_YouTube광고_소비자설문조사" [level=1] [ref=f7e12]
+          - generic [ref=f7e13]:
+            - text: GrowthShop(EDIT SELECT) 1차 Meta 광고 이후, 2차 YouTube 광고 기획을 위한 소비자 반응 조사입니다. 응답 전에 사이트(
+            - link "https://growthshop-psj.netlify.app/)를" [ref=f7e14] [cursor=pointer]:
+              - /url: https://growthshop-psj.netlify.app/)%EB%A5%BC
+            - text: 잠시 둘러보세요. 이름, 연락처 등 개인 식별 정보는 수집하지 않으며, 응답은 광고 타겟과 사이트 개선에만 사용됩니다. 약 3분 소요.
+        - generic [ref=f7e16]:
+          - generic [ref=f7e18]:
+            - link "Google에 로그인" [ref=f7e19] [cursor=pointer]:
+              - /url: https://accounts.google.com/AccountChooser?continue=https://docs.google.com/forms/d/e/1FAIpQLSdFQCL-uwW49rtCaYAoKCiqWTf88qJ0KiYjaxMGKgojI5h3ug/viewform&service=wise
+            - text: 하여 진행상황을 저장하세요.
+            - button "자세히 알아보기" [ref=f7e20] [cursor=pointer]
+          - generic [aria-hidden] [ref=f7e22]: "* 표시는 필수 질문임"
+      - list [ref=f7e23]:
+        - listitem [ref=f7e24]:
+          - generic [ref=f7e26]:
+            - generic [ref=f7e28]:
+              - heading "연령대를 선택해 주세요. 필수 질문" [level=3] [ref=f7e29]:
+                - generic [ref=f7e30]: 연령대를 선택해 주세요.
+                - generic "필수 질문" [ref=f7e31]: "*"
+              - generic [ref=f7e32]: 정확한 나이 대신 구간으로만 묻습니다.
+            - radiogroup "연령대를 선택해 주세요. 필수 질문" [ref=f7e35]:
+              - generic [ref=f7e36]:
+                - generic [ref=f7e39]:
+                  - generic [ref=f7e40]:
+                    - radio "19세 이하" [disabled]
+                  - generic [ref=f7e41]: 19세 이하
+                - generic [ref=f7e46]:
+                  - generic [ref=f7e47]:
+                    - radio "20~29세" [disabled]
+                  - generic [ref=f7e48]: 20~29세
+                - generic [ref=f7e53]:
+                  - generic [ref=f7e54]:
+                    - radio "30~39세" [disabled]
+                  - generic [ref=f7e55]: 30~39세
+                - generic [ref=f7e60]:
+                  - generic [ref=f7e61]:
+                    - radio "40~49세" [disabled]
+                  - generic [ref=f7e62]: 40~49세
+                - generic [ref=f7e67]:
+                  - generic [ref=f7e68]:
+                    - radio "50세 이상" [disabled]
+                  - generic [ref=f7e69]: 50세 이상
+        - listitem [ref=f7e72]:
+          - generic [ref=f7e74]:
+            - heading "성별을 선택해 주세요. 필수 질문" [level=3] [ref=f7e77]:
+              - generic [ref=f7e78]: 성별을 선택해 주세요.
+              - generic "필수 질문" [ref=f7e79]: "*"
+            - radiogroup "성별을 선택해 주세요. 필수 질문" [ref=f7e82]:
+              - generic [ref=f7e83]:
+                - generic [ref=f7e86]:
+                  - generic [ref=f7e87]:
+                    - radio "여성" [disabled]
+                  - generic [ref=f7e88]: 여성
+                - generic [ref=f7e93]:
+                  - generic [ref=f7e94]:
+                    - radio "남성" [disabled]
+                  - generic [ref=f7e95]: 남성
+                - generic [ref=f7e100]:
+                  - generic [ref=f7e101]:
+                    - radio "선택하지 않음" [disabled]
+                  - generic [ref=f7e102]: 선택하지 않음
+        - listitem [ref=f7e105]:
+          - generic [ref=f7e107]:
+            - heading "현재 직업 또는 주된 활동은 무엇인가요? 필수 질문" [level=3] [ref=f7e110]:
+              - generic [ref=f7e111]: 현재 직업 또는 주된 활동은 무엇인가요?
+              - generic "필수 질문" [ref=f7e112]: "*"
+            - radiogroup "현재 직업 또는 주된 활동은 무엇인가요? 필수 질문" [ref=f7e115]:
+              - generic [ref=f7e116]:
+                - generic [ref=f7e119]:
+                  - generic [ref=f7e120]:
+                    - radio "학생" [disabled]
+                  - generic [ref=f7e121]: 학생
+                - generic [ref=f7e126]:
+                  - generic [ref=f7e127]:
+                    - radio "직장인" [disabled]
+                  - generic [ref=f7e128]: 직장인
+                - generic [ref=f7e133]:
+                  - generic [ref=f7e134]:
+                    - radio "자영업·프리랜서" [disabled]
+                  - generic [ref=f7e135]: 자영업·프리랜서
+                - generic [ref=f7e140]:
+                  - generic [ref=f7e141]:
+                    - radio "전업 주부·육아" [disabled]
+                  - generic [ref=f7e142]: 전업 주부·육아
+                - generic [ref=f7e147]:
+                  - generic [ref=f7e148]:
+                    - radio "구직·기타" [disabled]
+                  - generic [ref=f7e149]: 구직·기타
+        - listitem [ref=f7e152]:
+          - generic [ref=f7e154]:
+            - heading "온라인 쇼핑몰을 얼마나 자주 이용하시나요? 필수 질문" [level=3] [ref=f7e157]:
+              - generic [ref=f7e158]: 온라인 쇼핑몰을 얼마나 자주 이용하시나요?
+              - generic "필수 질문" [ref=f7e159]: "*"
+            - radiogroup "온라인 쇼핑몰을 얼마나 자주 이용하시나요? 필수 질문" [ref=f7e162]:
+              - generic [ref=f7e163]:
+                - generic [ref=f7e166]:
+                  - generic [ref=f7e167]:
+                    - radio "거의 이용하지 않음" [disabled]
+                  - generic [ref=f7e168]: 거의 이용하지 않음
+                - generic [ref=f7e173]:
+                  - generic [ref=f7e174]:
+                    - radio "월 1회 미만" [disabled]
+                  - generic [ref=f7e175]: 월 1회 미만
+                - generic [ref=f7e180]:
+                  - generic [ref=f7e181]:
+                    - radio "월 1~2회" [disabled]
+                  - generic [ref=f7e182]: 월 1~2회
+                - generic [ref=f7e187]:
+                  - generic [ref=f7e188]:
+                    - radio "주 1회 정도" [disabled]
+                  - generic [ref=f7e189]: 주 1회 정도
+                - generic [ref=f7e194]:
+                  - generic [ref=f7e195]:
+                    - radio "주 2회 이상" [disabled]
+                  - generic [ref=f7e196]: 주 2회 이상
+        - listitem [ref=f7e199]:
+          - generic [ref=f7e201]:
+            - heading "패션·뷰티·라이프스타일 온라인 쇼핑에 쓰는 월평균 금액은 어느 정도인가요? 필수 질문" [level=3] [ref=f7e204]:
+              - generic [ref=f7e205]: 패션·뷰티·라이프스타일 온라인 쇼핑에 쓰는 월평균 금액은 어느 정도인가요?
+              - generic "필수 질문" [ref=f7e206]: "*"
+            - radiogroup "패션·뷰티·라이프스타일 온라인 쇼핑에 쓰는 월평균 금액은 어느 정도인가요? 필수 질문" [ref=f7e209]:
+              - generic [ref=f7e210]:
+                - generic [ref=f7e213]:
+                  - generic [ref=f7e214]:
+                    - radio "5만 원 미만" [disabled]
+                  - generic [ref=f7e215]: 5만 원 미만
+                - generic [ref=f7e220]:
+                  - generic [ref=f7e221]:
+                    - radio "5만 원 이상~15만 원 미만" [disabled]
+                  - generic [ref=f7e222]: 5만 원 이상~15만 원 미만
+                - generic [ref=f7e227]:
+                  - generic [ref=f7e228]:
+                    - radio "15만 원 이상~30만 원 미만" [disabled]
+                  - generic [ref=f7e229]: 15만 원 이상~30만 원 미만
+                - generic [ref=f7e234]:
+                  - generic [ref=f7e235]:
+                    - radio "30만 원 이상~50만 원 미만" [disabled]
+                  - generic [ref=f7e236]: 30만 원 이상~50만 원 미만
+                - generic [ref=f7e241]:
+                  - generic [ref=f7e242]:
+                    - radio "50만 원 이상" [disabled]
+                  - generic [ref=f7e243]: 50만 원 이상
+        - listitem [ref=f7e246]:
+          - generic [ref=f7e248]:
+            - generic [ref=f7e250]:
+              - heading "관심 있는 상품을 모두 선택해 주세요. 필수 질문" [level=3] [ref=f7e251]:
+                - generic [ref=f7e252]: 관심 있는 상품을 모두 선택해 주세요.
+                - generic "필수 질문" [ref=f7e253]: "*"
+              - generic [ref=f7e254]: EDIT SELECT 카테고리 기준입니다. 해당하는 항목을 모두 고르세요.
+            - list "관심 있는 상품을 모두 선택해 주세요. 필수 질문" [ref=f7e256]:
+              - listitem [ref=f7e257]:
+                - generic [ref=f7e259]:
+                  - checkbox "의류" [disabled] [ref=f7e260]
+                  - generic [ref=f7e263]: 의류
+              - listitem [ref=f7e266]:
+                - generic [ref=f7e268]:
+                  - checkbox "아우터" [disabled] [ref=f7e269]
+                  - generic [ref=f7e272]: 아우터
+              - listitem [ref=f7e275]:
+                - generic [ref=f7e277]:
+                  - checkbox "가방" [disabled] [ref=f7e278]
+                  - generic [ref=f7e281]: 가방
+              - listitem [ref=f7e284]:
+                - generic [ref=f7e286]:
+                  - checkbox "신발" [disabled] [ref=f7e287]
+                  - generic [ref=f7e290]: 신발
+              - listitem [ref=f7e293]:
+                - generic [ref=f7e295]:
+                  - checkbox "뷰티(메이크업·스킨케어)" [disabled] [ref=f7e296]
+                  - generic [ref=f7e299]: 뷰티(메이크업·스킨케어)
+              - listitem [ref=f7e302]:
+                - generic [ref=f7e304]:
+                  - checkbox "액세서리·잡화" [disabled] [ref=f7e305]
+                  - generic [ref=f7e308]: 액세서리·잡화
+              - listitem [ref=f7e311]:
+                - generic [ref=f7e313]:
+                  - checkbox "가전·디지털" [disabled] [ref=f7e314]
+                  - generic [ref=f7e317]: 가전·디지털
+              - listitem [ref=f7e320]:
+                - generic [ref=f7e322]:
+                  - checkbox "간편식·디저트" [disabled] [ref=f7e323]
+                  - generic [ref=f7e326]: 간편식·디저트
+        - listitem [ref=f7e329]:
+          - generic [ref=f7e331]:
+            - generic [ref=f7e333]:
+              - heading "GrowthShop(EDIT SELECT) 사이트의 첫인상은 어떠셨나요? 필수 질문" [level=3] [ref=f7e334]:
+                - generic [ref=f7e335]: GrowthShop(EDIT SELECT) 사이트의 첫인상은 어떠셨나요?
+                - generic "필수 질문" [ref=f7e336]: "*"
+              - generic [ref=f7e337]:
+                - link "https://growthshop-psj.netlify.app/" [ref=f7e338] [cursor=pointer]:
+                  - /url: https://growthshop-psj.netlify.app/
+                - text: 를 기준으로 1~5점으로 응답해 주세요.
+            - radiogroup "GrowthShop(EDIT SELECT) 사이트의 첫인상은 어떠셨나요? 필수 질문" [ref=f7e340]:
+              - generic [ref=f7e341]:
+                - generic [ref=f7e342]: 매우 부정적
+                - generic [ref=f7e346]:
+                  - generic [ref=f7e347]: "1"
+                  - generic [ref=f7e349]:
+                    - radio "1" [disabled]
+                - generic [ref=f7e350]:
+                  - generic [ref=f7e351]: "2"
+                  - generic [ref=f7e353]:
+                    - radio "2" [disabled]
+                - generic [ref=f7e354]:
+                  - generic [ref=f7e355]: "3"
+                  - generic [ref=f7e357]:
+                    - radio "3" [disabled]
+                - generic [ref=f7e358]:
+                  - generic [ref=f7e359]: "4"
+                  - generic [ref=f7e361]:
+                    - radio "4" [disabled]
+                - generic [ref=f7e362]:
+                  - generic [ref=f7e363]: "5"
+                  - generic [ref=f7e365]:
+                    - radio "5" [disabled]
+                - generic [ref=f7e366]: 매우 긍정적
+        - listitem [ref=f7e370]:
+          - generic [ref=f7e372]:
+            - heading "사이트에 진열된 상품은 얼마나 매력적으로 느껴지셨나요? 필수 질문" [level=3] [ref=f7e375]:
+              - generic [ref=f7e376]: 사이트에 진열된 상품은 얼마나 매력적으로 느껴지셨나요?
+              - generic "필수 질문" [ref=f7e377]: "*"
+            - radiogroup "사이트에 진열된 상품은 얼마나 매력적으로 느껴지셨나요? 필수 질문" [ref=f7e379]:
+              - generic [ref=f7e380]:
+                - generic [ref=f7e381]: 전혀 매력 없음
+                - generic [ref=f7e385]:
+                  - generic [ref=f7e386]: "1"
+                  - generic [ref=f7e388]:
+                    - radio "1" [disabled]
+                - generic [ref=f7e389]:
+                  - generic [ref=f7e390]: "2"
+                  - generic [ref=f7e392]:
+                    - radio "2" [disabled]
+                - generic [ref=f7e393]:
+                  - generic [ref=f7e394]: "3"
+                  - generic [ref=f7e396]:
+                    - radio "3" [disabled]
+                - generic [ref=f7e397]:
+                  - generic [ref=f7e398]: "4"
+                  - generic [ref=f7e400]:
+                    - radio "4" [disabled]
+                - generic [ref=f7e401]:
+                  - generic [ref=f7e402]: "5"
+                  - generic [ref=f7e404]:
+                    - radio "5" [disabled]
+                - generic [ref=f7e405]: 매우 매력적
+        - listitem [ref=f7e409]:
+          - generic [ref=f7e411]:
+            - generic [ref=f7e413]:
+              - heading "이 사이트에서 상품을 구매할 의향은 어느 정도인가요? 필수 질문" [level=3] [ref=f7e414]:
+                - generic [ref=f7e415]: 이 사이트에서 상품을 구매할 의향은 어느 정도인가요?
+                - generic "필수 질문" [ref=f7e416]: "*"
+              - generic [ref=f7e417]: 본 사이트는 체험용이며 실제 결제는 이루어지지 않습니다. 구매 의향만 응답해 주세요.
+            - radiogroup "이 사이트에서 상품을 구매할 의향은 어느 정도인가요? 필수 질문" [ref=f7e419]:
+              - generic [ref=f7e420]:
+                - generic [ref=f7e421]: 전혀 없다
+                - generic [ref=f7e425]:
+                  - generic [ref=f7e426]: "1"
+                  - generic [ref=f7e428]:
+                    - radio "1" [disabled]
+                - generic [ref=f7e429]:
+                  - generic [ref=f7e430]: "2"
+                  - generic [ref=f7e432]:
+                    - radio "2" [disabled]
+                - generic [ref=f7e433]:
+                  - generic [ref=f7e434]: "3"
+                  - generic [ref=f7e436]:
+                    - radio "3" [disabled]
+                - generic [ref=f7e437]:
+                  - generic [ref=f7e438]: "4"
+                  - generic [ref=f7e440]:
+                    - radio "4" [disabled]
+                - generic [ref=f7e441]:
+                  - generic [ref=f7e442]: "5"
+                  - generic [ref=f7e444]:
+                    - radio "5" [disabled]
+                - generic [ref=f7e445]: 매우 있다
+        - listitem [ref=f7e449]:
+          - generic [ref=f7e451]:
+            - heading "사이트에서 개선이 필요하다고 느끼는 부분을 모두 선택해 주세요. 필수 질문" [level=3] [ref=f7e454]:
+              - generic [ref=f7e455]: 사이트에서 개선이 필요하다고 느끼는 부분을 모두 선택해 주세요.
+              - generic "필수 질문" [ref=f7e456]: "*"
+            - list "사이트에서 개선이 필요하다고 느끼는 부분을 모두 선택해 주세요. 필수 질문" [ref=f7e458]:
+              - listitem [ref=f7e459]:
+                - generic [ref=f7e461]:
+                  - checkbox "상품 구성·다양성" [disabled] [ref=f7e462]
+                  - generic [ref=f7e465]: 상품 구성·다양성
+              - listitem [ref=f7e468]:
+                - generic [ref=f7e470]:
+                  - checkbox "가격·할인 정보" [disabled] [ref=f7e471]
+                  - generic [ref=f7e474]: 가격·할인 정보
+              - listitem [ref=f7e477]:
+                - generic [ref=f7e479]:
+                  - checkbox "상품 이미지·상세 설명" [disabled] [ref=f7e480]
+                  - generic [ref=f7e483]: 상품 이미지·상세 설명
+              - listitem [ref=f7e486]:
+                - generic [ref=f7e488]:
+                  - checkbox "검색·필터·정렬" [disabled] [ref=f7e489]
+                  - generic [ref=f7e492]: 검색·필터·정렬
+              - listitem [ref=f7e495]:
+                - generic [ref=f7e497]:
+                  - checkbox "디자인·사용 편의성" [disabled] [ref=f7e498]
+                  - generic [ref=f7e501]: 디자인·사용 편의성
+              - listitem [ref=f7e504]:
+                - generic [ref=f7e506]:
+                  - checkbox "리뷰·신뢰 정보" [disabled] [ref=f7e507]
+                  - generic [ref=f7e510]: 리뷰·신뢰 정보
+              - listitem [ref=f7e513]:
+                - generic [ref=f7e515]:
+                  - checkbox "개선이 필요한 부분이 없다" [disabled] [ref=f7e516]
+                  - generic [ref=f7e519]: 개선이 필요한 부분이 없다
+        - listitem [ref=f7e522]:
+          - generic [ref=f7e524]:
+            - heading "YouTube를 얼마나 자주 이용하시나요? 필수 질문" [level=3] [ref=f7e527]:
+              - generic [ref=f7e528]: YouTube를 얼마나 자주 이용하시나요?
+              - generic "필수 질문" [ref=f7e529]: "*"
+            - radiogroup "YouTube를 얼마나 자주 이용하시나요? 필수 질문" [ref=f7e532]:
+              - generic [ref=f7e533]:
+                - generic [ref=f7e536]:
+                  - generic [ref=f7e537]:
+                    - radio "거의 보지 않음" [disabled]
+                  - generic [ref=f7e538]: 거의 보지 않음
+                - generic [ref=f7e543]:
+                  - generic [ref=f7e544]:
+                    - radio "주 1~2일" [disabled]
+                  - generic [ref=f7e545]: 주 1~2일
+                - generic [ref=f7e550]:
+                  - generic [ref=f7e551]:
+                    - radio "주 3~5일" [disabled]
+                  - generic [ref=f7e552]: 주 3~5일
+                - generic [ref=f7e557]:
+                  - generic [ref=f7e558]:
+                    - radio "거의 매일 (1시간 미만)" [disabled]
+                  - generic [ref=f7e559]: 거의 매일 (1시간 미만)
+                - generic [ref=f7e564]:
+                  - generic [ref=f7e565]:
+                    - radio "거의 매일 (1시간 이상)" [disabled]
+                  - generic [ref=f7e566]: 거의 매일 (1시간 이상)
+        - listitem [ref=f7e569]:
+          - generic [ref=f7e571]:
+            - heading "YouTube에서 가장 선호하는 광고 형식은 무엇인가요? 필수 질문" [level=3] [ref=f7e574]:
+              - generic [ref=f7e575]: YouTube에서 가장 선호하는 광고 형식은 무엇인가요?
+              - generic "필수 질문" [ref=f7e576]: "*"
+            - radiogroup "YouTube에서 가장 선호하는 광고 형식은 무엇인가요? 필수 질문" [ref=f7e579]:
+              - generic [ref=f7e580]:
+                - generic [ref=f7e583]:
+                  - generic [ref=f7e584]:
+                    - radio "6초 범퍼 광고" [disabled]
+                  - generic [ref=f7e585]: 6초 범퍼 광고
+                - generic [ref=f7e590]:
+                  - generic [ref=f7e591]:
+                    - radio "건너뛸 수 있는 인스트림(15초 전후)" [disabled]
+                  - generic [ref=f7e592]: 건너뛸 수 있는 인스트림(15초 전후)
+                - generic [ref=f7e597]:
+                  - generic [ref=f7e598]:
+                    - radio "건너뛸 수 없는 짧은 광고" [disabled]
+                  - generic [ref=f7e599]: 건너뛸 수 없는 짧은 광고
+                - generic [ref=f7e604]:
+                  - generic [ref=f7e605]:
+                    - radio "YouTube 쇼츠 광고" [disabled]
+                  - generic [ref=f7e606]: YouTube 쇼츠 광고
+                - generic [ref=f7e611]:
+                  - generic [ref=f7e612]:
+                    - radio "크리에이터 착용·사용 리뷰 영상" [disabled]
+                  - generic [ref=f7e613]: 크리에이터 착용·사용 리뷰 영상
+                - generic [ref=f7e618]:
+                  - generic [ref=f7e619]:
+                    - radio "상품 소개·하울 스타일 영상" [disabled]
+                  - generic [ref=f7e620]: 상품 소개·하울 스타일 영상
+        - listitem [ref=f7e623]:
+          - generic [ref=f7e625]:
+            - heading "YouTube 광고에서 클릭하거나 관심을 갖게 되는 요소를 모두 선택해 주세요. 필수 질문" [level=3] [ref=f7e628]:
+              - generic [ref=f7e629]: YouTube 광고에서 클릭하거나 관심을 갖게 되는 요소를 모두 선택해 주세요.
+              - generic "필수 질문" [ref=f7e630]: "*"
+            - list "YouTube 광고에서 클릭하거나 관심을 갖게 되는 요소를 모두 선택해 주세요. 필수 질문" [ref=f7e632]:
+              - listitem [ref=f7e633]:
+                - generic [ref=f7e635]:
+                  - checkbox "눈에 띄는 할인·가격" [disabled] [ref=f7e636]
+                  - generic [ref=f7e639]: 눈에 띄는 할인·가격
+              - listitem [ref=f7e642]:
+                - generic [ref=f7e644]:
+                  - checkbox "실제 착용·사용 장면" [disabled] [ref=f7e645]
+                  - generic [ref=f7e648]: 실제 착용·사용 장면
+              - listitem [ref=f7e651]:
+                - generic [ref=f7e653]:
+                  - checkbox "에디터·크리에이터 추천" [disabled] [ref=f7e654]
+                  - generic [ref=f7e657]: 에디터·크리에이터 추천
+              - listitem [ref=f7e660]:
+                - generic [ref=f7e662]:
+                  - checkbox "리뷰·평점 언급" [disabled] [ref=f7e663]
+                  - generic [ref=f7e666]: 리뷰·평점 언급
+              - listitem [ref=f7e669]:
+                - generic [ref=f7e671]:
+                  - checkbox "단독·한정 상품" [disabled] [ref=f7e672]
+                  - generic [ref=f7e675]: 단독·한정 상품
+              - listitem [ref=f7e678]:
+                - generic [ref=f7e680]:
+                  - checkbox "스타일링·활용 아이디어" [disabled] [ref=f7e681]
+                  - generic [ref=f7e684]: 스타일링·활용 아이디어
+              - listitem [ref=f7e687]:
+                - generic [ref=f7e689]:
+                  - checkbox "광고가 짧고 부담이 적음" [disabled] [ref=f7e690]
+                  - generic [ref=f7e693]: 광고가 짧고 부담이 적음
+        - listitem [ref=f7e696]:
+          - generic [ref=f7e698]:
+            - heading "이 유형의 상품을 살 때 가격을 얼마나 중요하게 보시나요? 필수 질문" [level=3] [ref=f7e701]:
+              - generic [ref=f7e702]: 이 유형의 상품을 살 때 가격을 얼마나 중요하게 보시나요?
+              - generic "필수 질문" [ref=f7e703]: "*"
+            - radiogroup "이 유형의 상품을 살 때 가격을 얼마나 중요하게 보시나요? 필수 질문" [ref=f7e705]:
+              - generic [ref=f7e706]:
+                - generic [ref=f7e707]: 거의 중요하지 않음
+                - generic [ref=f7e711]:
+                  - generic [ref=f7e712]: "1"
+                  - generic [ref=f7e714]:
+                    - radio "1" [disabled]
+                - generic [ref=f7e715]:
+                  - generic [ref=f7e716]: "2"
+                  - generic [ref=f7e718]:
+                    - radio "2" [disabled]
+                - generic [ref=f7e719]:
+                  - generic [ref=f7e720]: "3"
+                  - generic [ref=f7e722]:
+                    - radio "3" [disabled]
+                - generic [ref=f7e723]:
+                  - generic [ref=f7e724]: "4"
+                  - generic [ref=f7e726]:
+                    - radio "4" [disabled]
+                - generic [ref=f7e727]:
+                  - generic [ref=f7e728]: "5"
+                  - generic [ref=f7e730]:
+                    - radio "5" [disabled]
+                - generic [ref=f7e731]: 매우 중요함
+        - listitem [ref=f7e735]:
+          - generic [ref=f7e737]:
+            - heading "구매를 망설이게 하는 요인을 모두 선택해 주세요. 필수 질문" [level=3] [ref=f7e740]:
+              - generic [ref=f7e741]: 구매를 망설이게 하는 요인을 모두 선택해 주세요.
+              - generic "필수 질문" [ref=f7e742]: "*"
+            - list "구매를 망설이게 하는 요인을 모두 선택해 주세요. 필수 질문" [ref=f7e744]:
+              - listitem [ref=f7e745]:
+                - generic [ref=f7e747]:
+                  - checkbox "가격 부담" [disabled] [ref=f7e748]
+                  - generic [ref=f7e751]: 가격 부담
+              - listitem [ref=f7e754]:
+                - generic [ref=f7e756]:
+                  - checkbox "실물과 다를 수 있다는 우려" [disabled] [ref=f7e757]
+                  - generic [ref=f7e760]: 실물과 다를 수 있다는 우려
+              - listitem [ref=f7e763]:
+                - generic [ref=f7e765]:
+                  - checkbox "사이즈·핏 정보 부족" [disabled] [ref=f7e766]
+                  - generic [ref=f7e769]: 사이즈·핏 정보 부족
+              - listitem [ref=f7e772]:
+                - generic [ref=f7e774]:
+                  - checkbox "배송·교환·반품 조건" [disabled] [ref=f7e775]
+                  - generic [ref=f7e778]: 배송·교환·반품 조건
+              - listitem [ref=f7e781]:
+                - generic [ref=f7e783]:
+                  - checkbox "브랜드를 잘 모름" [disabled] [ref=f7e784]
+                  - generic [ref=f7e787]: 브랜드를 잘 모름
+              - listitem [ref=f7e790]:
+                - generic [ref=f7e792]:
+                  - checkbox "결제·사이트 신뢰" [disabled] [ref=f7e793]
+                  - generic [ref=f7e796]: 결제·사이트 신뢰
+              - listitem [ref=f7e799]:
+                - generic [ref=f7e801]:
+                  - checkbox "원하는 상품이 없음" [disabled] [ref=f7e802]
+                  - generic [ref=f7e805]: 원하는 상품이 없음
+              - listitem [ref=f7e808]:
+                - generic [ref=f7e810]:
+                  - checkbox "망설일 요인이 없음" [disabled] [ref=f7e811]
+                  - generic [ref=f7e814]: 망설일 요인이 없음
+      - generic [ref=f7e818]:
+        - button "제출" [ref=f7e820] [cursor=pointer]
+        - button "양식 지우기" [ref=f7e825] [cursor=pointer]
+    - generic [ref=f7e829]:
+      - generic [ref=f7e830]:
+        - text: 이 콘텐츠는 Google이 만들거나 승인하지 않았습니다. -
+        - link "서비스 약관" [ref=f7e831] [cursor=pointer]:
+          - /url: https://policies.google.com/terms
+        - text: "-"
+        - link "개인정보처리방침" [ref=f7e832] [cursor=pointer]:
+          - /url: https://policies.google.com/privacy
+        - paragraph [ref=f7e833]:
+          - text: 양식이 의심스러운가요?
+          - link "보고서" [ref=f7e834] [cursor=pointer]:
+            - /url: https://docs.google.com/forms/d/e/1FAIpQLSdFQCL-uwW49rtCaYAoKCiqWTf88qJ0KiYjaxMGKgojI5h3ug/abuse
+      - link [ref=f7e836] [cursor=pointer]:
+        - /url: //www.google.com/forms/about/?utm_source=product&utm_medium=forms_logo&utm_campaign=forms
+        - img "Google" [ref=f7e837]
+        - text: 설문지
+  - generic [ref=f7e841]:
+    - button "고객센터" [ref=f7e842] [cursor=pointer]
+    - tooltip [aria-hidden] [ref=f7e845]: 고객센터

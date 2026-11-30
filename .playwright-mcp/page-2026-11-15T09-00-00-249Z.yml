@@ -1,0 +1,464 @@
+- generic [ref=e1]:
+  - generic [ref=e2]: EDIT SELECT
+  - banner [ref=e3]:
+    - link "EDITSELECT" [ref=e4] [cursor=pointer]:
+      - /url: ./
+    - navigation [ref=e5]:
+      - button "ALL" [ref=e6] [cursor=pointer]
+      - button "CLOTHING" [ref=e7] [cursor=pointer]
+      - button "BAGS" [ref=e8] [cursor=pointer]
+      - button "SHOES" [ref=e9] [cursor=pointer]
+      - button "BEAUTY" [ref=e10] [cursor=pointer]
+    - generic [ref=e11]:
+      - button "검색" [ref=e12] [cursor=pointer]: ⌕
+      - button "BAG 0" [ref=e338] [cursor=pointer]
+  - main [ref=e14]:
+    - generic [ref=e15]:
+      - generic [ref=e16]:
+        - generic [ref=e17]: THE CURATED EDIT · 2026
+        - heading [level=1] [ref=e18]:
+          - text: Find your
+          - emphasis [ref=e19]: everyday
+          - text: favorite.
+        - paragraph [ref=e20]: 당신의 일상에 영감을 더하는 취향의 발견.지금 가장 사랑받는 아이템을 만나보세요.
+        - link "EXPLORE COLLECTION ↗" [ref=e21] [cursor=pointer]:
+          - /url: "#catalog"
+      - generic [ref=e22]: SELECTED FOR YOUSTYLE · OBJECT · BEAUTY
+    - generic [ref=e24]:
+      - generic [ref=e25]: ✦ CURATED COLLECTION
+      - generic [ref=e26]: ✦ EDITOR'S PICKS
+      - generic [ref=e27]: ✦ DISCOVER YOUR STYLE
+    - generic [ref=e28]:
+      - generic [ref=e30]:
+        - text: THE COLLECTION
+        - heading "Discover the edit." [level=2] [ref=e31]
+      - generic [ref=e32]:
+        - generic [ref=e246]:
+          - button "전체" [ref=e551] [cursor=pointer]
+          - button "의류" [ref=e552] [cursor=pointer]
+          - button "메이크업" [ref=e553] [cursor=pointer]
+          - button "가방" [ref=e554] [cursor=pointer]
+          - button "헤어&바디" [ref=e555] [cursor=pointer]
+          - button "신발" [ref=e556] [cursor=pointer]
+          - button "맨뷰티" [ref=e557] [cursor=pointer]
+          - button "아우터" [ref=e558] [cursor=pointer]
+          - button "하의" [ref=e559] [cursor=pointer]
+          - button "액세서리" [ref=e560] [cursor=pointer]
+          - button "간편식/디저트" [ref=e561] [cursor=pointer]
+          - button "가전/디지털" [ref=e562] [cursor=pointer]
+          - button "디바이스" [ref=e563] [cursor=pointer]
+          - button "스킨케어" [ref=e564] [cursor=pointer]
+          - button "잡화" [ref=e565] [cursor=pointer]
+        - generic [ref=e33]:
+          - textbox "상품 검색" [ref=e34]:
+            - /placeholder: 상품명 · 브랜드 검색
+          - combobox "정렬" [ref=e35]:
+            - option "인기순" [selected]
+            - option "낮은 가격순"
+            - option "높은 가격순"
+            - option "리뷰 많은순"
+      - paragraph [ref=e262]: 200 ITEMS
+      - generic [ref=e53]:
+        - article [ref=e758]:
+          - generic [ref=e759] [cursor=pointer]:
+            - img "(우먼)파인 캐시미어 100 홀가먼트 브이넥 니트 - 7 COLOR" [ref=e760]
+            - generic [ref=e761]: 42% OFF
+            - button "찜" [ref=e762]: ♡
+          - generic [ref=e763]:
+            - generic [ref=e764]: SUARE WOMEN
+            - generic [ref=e765] [cursor=pointer]: (우먼)파인 캐시미어 100 홀가먼트 브이넥 니트 - 7 COLOR
+            - generic [ref=e766]:
+              - strong [ref=e767]: ₩86,782
+              - deletion [ref=e768]: ₩150,000
+            - generic [ref=e769]: ★ 5.0 · 리뷰 41
+        - article [ref=e770]:
+          - generic [ref=e771] [cursor=pointer]:
+            - img "(우먼)파인 캐시미어 100 홀가먼트 니트- 13 COLOR" [ref=e772]
+            - generic [ref=e773]: 42% OFF
+            - button "찜" [ref=e774]: ♡
+          - generic [ref=e775]:
+            - generic [ref=e776]: SUARE WOMEN
+            - generic [ref=e777] [cursor=pointer]: (우먼)파인 캐시미어 100 홀가먼트 니트- 13 COLOR
+            - generic [ref=e778]:
+              - strong [ref=e779]: ₩86,782
+              - deletion [ref=e780]: ₩150,000
+            - generic [ref=e781]: ★ 5.0 · 리뷰 11
+        - article [ref=e782]:
+          - generic [ref=e783] [cursor=pointer]:
+            - img "플리츠 슬릿 레이온 스커트_charcoal" [ref=e784]
+            - generic [ref=e785]: 33% OFF
+            - button "찜" [ref=e786]: ♡
+          - generic [ref=e787]:
+            - generic [ref=e788]: OFF AND AWAY
+            - generic [ref=e789] [cursor=pointer]: 플리츠 슬릿 레이온 스커트_charcoal
+            - generic [ref=e790]:
+              - strong [ref=e791]: ₩79,212
+              - deletion [ref=e792]: ₩119,800
+            - generic [ref=e793]: ★ 5.0 · 리뷰 105
+        - article [ref=e794]:
+          - generic [ref=e795] [cursor=pointer]:
+            - img "LUNE FUR REVERSIBLE BOMBER_ASH KHAKI" [ref=e796]
+            - generic [ref=e797]: 27% OFF
+            - button "찜" [ref=e798]: ♡
+          - generic [ref=e799]:
+            - generic [ref=e800]: MangoManyPlease
+            - generic [ref=e801] [cursor=pointer]: LUNE FUR REVERSIBLE BOMBER_ASH KHAKI
+            - generic [ref=e802]:
+              - strong [ref=e803]: ₩215,878
+              - deletion [ref=e804]: ₩299,000
+            - generic [ref=e805]: ★ 0.0 · 리뷰 0
+        - article [ref=e806]:
+          - generic [ref=e807] [cursor=pointer]:
+            - img "[NEW컬러추가][단독] Oversized tweed jacket SW5SJ102_3color" [ref=e808]
+            - generic [ref=e809]: 42% OFF
+            - button "찜" [ref=e810]: ♡
+          - generic [ref=e811]:
+            - generic [ref=e812]: LOEUVRE
+            - generic [ref=e813] [cursor=pointer]: "[NEW컬러추가][단독] Oversized tweed jacket SW5SJ102_3color"
+            - generic [ref=e814]:
+              - strong [ref=e815]: ₩149,844
+              - deletion [ref=e816]: ₩259,000
+            - generic [ref=e817]: ★ 4.9 · 리뷰 924
+        - article [ref=e818]:
+          - generic [ref=e819] [cursor=pointer]:
+            - img "(우먼)파인 캐시미어 100 라운드 가디건 - 7 COLOR" [ref=e820]
+            - generic [ref=e821]: 42% OFF
+            - button "찜" [ref=e822]: ♡
+          - generic [ref=e823]:
+            - generic [ref=e824]: SUARE WOMEN
+            - generic [ref=e825] [cursor=pointer]: (우먼)파인 캐시미어 100 라운드 가디건 - 7 COLOR
+            - generic [ref=e826]:
+              - strong [ref=e827]: ₩94,304
+              - deletion [ref=e828]: ₩163,000
+            - generic [ref=e829]: ★ 5.0 · 리뷰 15
+        - article [ref=e830]:
+          - generic [ref=e831] [cursor=pointer]:
+            - img "라운드 슬림핏 니트 A라인 스커트 셋업 (XO4OW009L0)" [ref=e832]
+            - generic [ref=e833]: 61% OFF
+            - button "찜" [ref=e834]: ♡
+          - generic [ref=e835]:
+            - generic [ref=e836]: Bonispax
+            - generic [ref=e837] [cursor=pointer]: 라운드 슬림핏 니트 A라인 스커트 셋업 (XO4OW009L0)
+            - generic [ref=e838]:
+              - strong [ref=e839]: ₩37,905
+              - deletion [ref=e840]: ₩99,000
+            - generic [ref=e841]: ★ 4.7 · 리뷰 6
+        - article [ref=e842]:
+          - generic [ref=e843] [cursor=pointer]:
+            - img "Faux Leather Double Placket Blouson Zip-up Jumper SL6AM802-10" [ref=e844]
+            - generic [ref=e845]: 38% OFF
+            - button "찜" [ref=e846]: ♡
+          - generic [ref=e847]:
+            - generic [ref=e848]: LOEUVRE
+            - generic [ref=e849] [cursor=pointer]: Faux Leather Double Placket Blouson Zip-up Jumper SL6AM802-10
+            - generic [ref=e850]:
+              - strong [ref=e851]: ₩179,143
+              - deletion [ref=e852]: ₩289,000
+            - generic [ref=e853]: ★ 5.0 · 리뷰 2
+        - article [ref=e854]:
+          - generic [ref=e855] [cursor=pointer]:
+            - img "[듀오] 헤라 블랙 쿠션 파운데이션 15g*2개 (본품 +리필) +글로우 쿠션 미니 +아이코닉 베이스 툴킷 4종" [ref=e856]
+            - generic [ref=e857]: 19% OFF
+            - button "찜" [ref=e858]: ♡
+          - generic [ref=e859]:
+            - generic [ref=e860]: HERA
+            - generic [ref=e861] [cursor=pointer]: "[듀오] 헤라 블랙 쿠션 파운데이션 15g*2개 (본품 +리필) +글로우 쿠션 미니 +아이코닉 베이스 툴킷 4종"
+            - generic [ref=e862]:
+              - strong [ref=e863]: ₩59,755
+              - deletion [ref=e864]: ₩74,000
+            - generic [ref=e865]: ★ 4.9 · 리뷰 3,456
+        - article [ref=e866]:
+          - generic [ref=e867] [cursor=pointer]:
+            - img "[단독]NOA BAG 2COLORS" [ref=e868]
+            - generic [ref=e869]: 25% OFF
+            - button "찜" [ref=e870]: ♡
+          - generic [ref=e871]:
+            - generic [ref=e872]: MONOROW
+            - generic [ref=e873] [cursor=pointer]: "[단독]NOA BAG 2COLORS"
+            - generic [ref=e874]:
+              - strong [ref=e875]: ₩140,588
+              - deletion [ref=e876]: ₩189,000
+            - generic [ref=e877]: ★ 4.9 · 리뷰 606
+        - article [ref=e878]:
+          - generic [ref=e879] [cursor=pointer]:
+            - img "엘레강스 레이스 배색 새틴 민소매 (GQCLW001D)" [ref=e880]
+            - generic [ref=e881]: 66% OFF
+            - button "찜" [ref=e882]: ♡
+          - generic [ref=e883]:
+            - generic [ref=e884]: GGPX
+            - generic [ref=e885] [cursor=pointer]: 엘레강스 레이스 배색 새틴 민소매 (GQCLW001D)
+            - generic [ref=e886]:
+              - strong [ref=e887]: ₩19,950
+              - deletion [ref=e888]: ₩59,000
+            - generic [ref=e889]: ★ 4.9 · 리뷰 349
+        - article [ref=e890]:
+          - generic [ref=e891] [cursor=pointer]:
+            - img "[민하PICK][단독] TLT Satchel M (TLT 사첼 미듐)_3colors" [ref=e892]
+            - generic [ref=e893]: 15% OFF
+            - button "찜" [ref=e894]: ♡
+          - generic [ref=e895]:
+            - generic [ref=e896]: vunque
+            - generic [ref=e897] [cursor=pointer]: "[민하PICK][단독] TLT Satchel M (TLT 사첼 미듐)_3colors"
+            - generic [ref=e898]:
+              - strong [ref=e899]: ₩301,750
+              - deletion [ref=e900]: ₩355,000
+            - generic [ref=e901]: ★ 4.9 · 리뷰 12
+        - article [ref=e902]:
+          - generic [ref=e903] [cursor=pointer]:
+            - img "[단독]베베앙 K8 82gsm 프리미엄 엠보싱 물티슈 캡형 70매 20팩" [ref=e904]
+            - generic [ref=e905]: 77% OFF
+            - button "찜" [ref=e906]: ♡
+          - generic [ref=e907]:
+            - generic [ref=e908]: Bebeen
+            - generic [ref=e909] [cursor=pointer]: "[단독]베베앙 K8 82gsm 프리미엄 엠보싱 물티슈 캡형 70매 20팩"
+            - generic [ref=e910]:
+              - strong [ref=e911]: ₩17,640
+              - deletion [ref=e912]: ₩79,800
+            - generic [ref=e913]: ★ 5.0 · 리뷰 288
+        - article [ref=e914]:
+          - generic [ref=e915] [cursor=pointer]:
+            - img "[단독]Davie 데이비 메리제인 스퀘어토 플랫슈즈(2way)_F359_3colors_1cm_2cm_3cm_4.5cm" [ref=e916]
+            - generic [ref=e917]: 46% OFF
+            - button "찜" [ref=e918]: ♡
+          - generic [ref=e919]:
+            - generic [ref=e920]: AVISPA
+            - generic [ref=e921] [cursor=pointer]: "[단독]Davie 데이비 메리제인 스퀘어토 플랫슈즈(2way)_F359_3colors_1cm_2cm_3cm_4.5cm"
+            - generic [ref=e922]:
+              - strong [ref=e923]: ₩52,696
+              - deletion [ref=e924]: ₩99,000
+            - generic [ref=e925]: ★ 4.9 · 리뷰 2,509
+        - article [ref=e926]:
+          - generic [ref=e927] [cursor=pointer]:
+            - img "BANT V KNIT_6COLORS" [ref=e928]
+            - generic [ref=e929]: 27% OFF
+            - button "찜" [ref=e930]: ♡
+          - generic [ref=e931]:
+            - generic [ref=e932]: MangoManyPlease
+            - generic [ref=e933] [cursor=pointer]: BANT V KNIT_6COLORS
+            - generic [ref=e934]:
+              - strong [ref=e935]: ₩85,918
+              - deletion [ref=e936]: ₩119,000
+            - generic [ref=e937]: ★ 5.0 · 리뷰 9
+        - article [ref=e938]:
+          - generic [ref=e939] [cursor=pointer]:
+            - img "(우먼)코튼 캐시 브이넥 니트 - 4 COLOR" [ref=e940]
+            - generic [ref=e941]: 48% OFF
+            - button "찜" [ref=e942]: ♡
+          - generic [ref=e943]:
+            - generic [ref=e944]: SUARE WOMEN
+            - generic [ref=e945] [cursor=pointer]: (우먼)코튼 캐시 브이넥 니트 - 4 COLOR
+            - generic [ref=e946]:
+              - strong [ref=e947]: ₩37,192
+              - deletion [ref=e948]: ₩72,000
+            - generic [ref=e949]: ★ 4.9 · 리뷰 148
+        - article [ref=e950]:
+          - generic [ref=e951] [cursor=pointer]:
+            - img "[단독][NEW컬러 발매] BELLO WOOL COAT_3COLORS" [ref=e952]
+            - generic [ref=e953]: 27% OFF
+            - button "찜" [ref=e954]: ♡
+          - generic [ref=e955]:
+            - generic [ref=e956]: MangoManyPlease
+            - generic [ref=e957] [cursor=pointer]: "[단독][NEW컬러 발매] BELLO WOOL COAT_3COLORS"
+            - generic [ref=e958]:
+              - strong [ref=e959]: ₩266,418
+              - deletion [ref=e960]: ₩369,000
+            - generic [ref=e961]: ★ 5.0 · 리뷰 78
+        - article [ref=e962]:
+          - generic [ref=e963] [cursor=pointer]:
+            - img "[6차] Cozy plaid check shirt_3 Colors" [ref=e964]
+            - generic [ref=e965]: 40% OFF
+            - button "찜" [ref=e966]: ♡
+          - generic [ref=e967]:
+            - generic [ref=e968]: slowlolli
+            - generic [ref=e969] [cursor=pointer]: "[6차] Cozy plaid check shirt_3 Colors"
+            - generic [ref=e970]:
+              - strong [ref=e971]: ₩82,716
+              - deletion [ref=e972]: ₩139,000
+            - generic [ref=e973]: ★ 5.0 · 리뷰 370
+        - article [ref=e974]:
+          - generic [ref=e975] [cursor=pointer]:
+            - img "[단독] 컴포트 생지 데님" [ref=e976]
+            - generic [ref=e977]: 17% OFF
+            - button "찜" [ref=e978]: ♡
+          - generic [ref=e979]:
+            - generic [ref=e980]: ARETE
+            - generic [ref=e981] [cursor=pointer]: "[단독] 컴포트 생지 데님"
+            - generic [ref=e982]:
+              - strong [ref=e983]: ₩80,170
+              - deletion [ref=e984]: ₩97,000
+            - generic [ref=e985]: ★ 0.0 · 리뷰 0
+        - article [ref=e986]:
+          - generic [ref=e987] [cursor=pointer]:
+            - img "[W컨셉 단독][1+1][2PACK] [19차 리오더] 마이 애티튜드 니트 가디건_(8color)" [ref=e988]
+            - generic [ref=e989]: 62% OFF
+            - button "찜" [ref=e990]: ♡
+          - generic [ref=e991]:
+            - generic [ref=e992]: LOVLOV
+            - generic [ref=e993] [cursor=pointer]: "[W컨셉 단독][1+1][2PACK] [19차 리오더] 마이 애티튜드 니트 가디건_(8color)"
+            - generic [ref=e994]:
+              - strong [ref=e995]: ₩98,040
+              - deletion [ref=e996]: ₩258,000
+            - generic [ref=e997]: ★ 4.9 · 리뷰 3,105
+        - article [ref=e998]:
+          - generic [ref=e999] [cursor=pointer]:
+            - img "Asymmetric Placket Faux Suede Jacket SL5XJ830-B8" [ref=e1000]
+            - generic [ref=e1001]: 33% OFF
+            - button "찜" [ref=e1002]: ♡
+          - generic [ref=e1003]:
+            - generic [ref=e1004]: LOEUVRE
+            - generic [ref=e1005] [cursor=pointer]: Asymmetric Placket Faux Suede Jacket SL5XJ830-B8
+            - generic [ref=e1006]:
+              - strong [ref=e1007]: ₩237,371
+              - deletion [ref=e1008]: ₩359,000
+            - generic [ref=e1009]: ★ 4.9 · 리뷰 506
+        - article [ref=e1010]:
+          - generic [ref=e1011] [cursor=pointer]:
+            - img "Leather zip-up blouson jacket Black [N6ALJK01]" [ref=e1012]
+            - generic [ref=e1013]: 18% OFF
+            - button "찜" [ref=e1014]: ♡
+          - generic [ref=e1015]:
+            - generic [ref=e1016]: NILBY P
+            - generic [ref=e1017] [cursor=pointer]: Leather zip-up blouson jacket Black [N6ALJK01]
+            - generic [ref=e1018]:
+              - strong [ref=e1019]: ₩210,150
+              - deletion [ref=e1020]: ₩259,000
+            - generic [ref=e1021]: ★ 4.9 · 리뷰 679
+        - article [ref=e1022]:
+          - generic [ref=e1023] [cursor=pointer]:
+            - img "FLOW BAG_7COLORS" [ref=e1024]
+            - generic [ref=e1025]: 19% OFF
+            - button "찜" [ref=e1026]: ♡
+          - generic [ref=e1027]:
+            - generic [ref=e1028]: MUNIER
+            - generic [ref=e1029] [cursor=pointer]: FLOW BAG_7COLORS
+            - generic [ref=e1030]:
+              - strong [ref=e1031]: ₩120,317
+              - deletion [ref=e1032]: ₩149,000
+            - generic [ref=e1033]: ★ 4.9 · 리뷰 202
+        - article [ref=e1034]:
+          - generic [ref=e1035] [cursor=pointer]:
+            - img "Faux Leather Double Placket Blouson Zip-up Jumper SL6AM802-94" [ref=e1036]
+            - generic [ref=e1037]: 38% OFF
+            - button "찜" [ref=e1038]: ♡
+          - generic [ref=e1039]:
+            - generic [ref=e1040]: LOEUVRE
+            - generic [ref=e1041] [cursor=pointer]: Faux Leather Double Placket Blouson Zip-up Jumper SL6AM802-94
+            - generic [ref=e1042]:
+              - strong [ref=e1043]: ₩179,143
+              - deletion [ref=e1044]: ₩289,000
+            - generic [ref=e1045]: ★ 5.0 · 리뷰 2
+        - article [ref=e1046]:
+          - generic [ref=e1047] [cursor=pointer]:
+            - img "26FW 울트라 파인울100 홀가먼트 풀오버 블랙" [ref=e1048]
+            - generic [ref=e1049]: 0% OFF
+            - button "찜" [ref=e1050]: ♡
+          - generic [ref=e1051]:
+            - generic [ref=e1052]: BARNEYS NEWYORK
+            - generic [ref=e1053] [cursor=pointer]: 26FW 울트라 파인울100 홀가먼트 풀오버 블랙
+            - generic [ref=e1054]:
+              - strong [ref=e1055]: ₩79,000
+              - deletion [ref=e1056]: ₩79,000
+            - generic [ref=e1057]: ★ 5.0 · 리뷰 2
+        - article [ref=e1058]:
+          - generic [ref=e1059] [cursor=pointer]:
+            - img "Noctel dress (2colors)" [ref=e1060]
+            - generic [ref=e1061]: 21% OFF
+            - button "찜" [ref=e1062]: ♡
+          - generic [ref=e1063]:
+            - generic [ref=e1064]: IvanaHelsinki
+            - generic [ref=e1065] [cursor=pointer]: Noctel dress (2colors)
+            - generic [ref=e1066]:
+              - strong [ref=e1067]: ₩217,126
+              - deletion [ref=e1068]: ₩278,000
+            - generic [ref=e1069]: ★ 5.0 · 리뷰 10
+        - article [ref=e1070]:
+          - generic [ref=e1071] [cursor=pointer]:
+            - img "베베앙 75gsm 프리미엄 골드 물티슈 캡형 70매 20팩" [ref=e1072]
+            - generic [ref=e1073]: 73% OFF
+            - button "찜" [ref=e1074]: ♡
+          - generic [ref=e1075]:
+            - generic [ref=e1076]: Bebeen
+            - generic [ref=e1077] [cursor=pointer]: 베베앙 75gsm 프리미엄 골드 물티슈 캡형 70매 20팩
+            - generic [ref=e1078]:
+              - strong [ref=e1079]: ₩16,706
+              - deletion [ref=e1080]: ₩64,000
+            - generic [ref=e1081]: ★ 5.0 · 리뷰 1,286
+        - article [ref=e1082]:
+          - generic [ref=e1083] [cursor=pointer]:
+            - img "[단독] 웰드 스카프 티셔츠 [ivory]" [ref=e1084]
+            - generic [ref=e1085]: 17% OFF
+            - button "찜" [ref=e1086]: ♡
+          - generic [ref=e1087]:
+            - generic [ref=e1088]: ARETE
+            - generic [ref=e1089] [cursor=pointer]: "[단독] 웰드 스카프 티셔츠 [ivory]"
+            - generic [ref=e1090]:
+              - strong [ref=e1091]: ₩42,978
+              - deletion [ref=e1092]: ₩52,000
+            - generic [ref=e1093]: ★ 0.0 · 리뷰 0
+        - article [ref=e1094]:
+          - generic [ref=e1095] [cursor=pointer]:
+            - img "[단독] KULLY PETIT FUR JACKET_CREAM" [ref=e1096]
+            - generic [ref=e1097]: 27% OFF
+            - button "찜" [ref=e1098]: ♡
+          - generic [ref=e1099]:
+            - generic [ref=e1100]: MangoManyPlease
+            - generic [ref=e1101] [cursor=pointer]: "[단독] KULLY PETIT FUR JACKET_CREAM"
+            - generic [ref=e1102]:
+              - strong [ref=e1103]: ₩194,218
+              - deletion [ref=e1104]: ₩269,000
+            - generic [ref=e1105]: ★ 5.0 · 리뷰 47
+        - article [ref=e1106]:
+          - generic [ref=e1107] [cursor=pointer]:
+            - img "[7차]NIA Notched collar A-line long dress (Brown/Charcoal gray/Black)" [ref=e1108]
+            - generic [ref=e1109]: 20% OFF
+            - button "찜" [ref=e1110]: ♡
+          - generic [ref=e1111]:
+            - generic [ref=e1112]: BAU by Bride And You
+            - generic [ref=e1113] [cursor=pointer]: "[7차]NIA Notched collar A-line long dress (Brown/Charcoal gray/Black)"
+            - generic [ref=e1114]:
+              - strong [ref=e1115]: ₩318,200
+              - deletion [ref=e1116]: ₩398,000
+            - generic [ref=e1117]: ★ 4.9 · 리뷰 193
+        - article [ref=e1118]:
+          - generic [ref=e1119] [cursor=pointer]:
+            - img "NOEN CUPRA SHIRT - PURPLE" [ref=e1120]
+            - generic [ref=e1121]: 23% OFF
+            - button "찜" [ref=e1122]: ♡
+          - generic [ref=e1123]:
+            - generic [ref=e1124]: MOONEED
+            - generic [ref=e1125] [cursor=pointer]: NOEN CUPRA SHIRT - PURPLE
+            - generic [ref=e1126]:
+              - strong [ref=e1127]: ₩129,901
+              - deletion [ref=e1128]: ₩169,000
+            - generic [ref=e1129]: ★ 4.8 · 리뷰 78
+        - article [ref=e1130]:
+          - generic [ref=e1131] [cursor=pointer]:
+            - img "에끌로 새틴 레이스 블라우스" [ref=e1132]
+            - generic [ref=e1133]: 41% OFF
+            - button "찜" [ref=e1134]: ♡
+          - generic [ref=e1135]:
+            - generic [ref=e1136]: MEMUA
+            - generic [ref=e1137] [cursor=pointer]: 에끌로 새틴 레이스 블라우스
+            - generic [ref=e1138]:
+              - strong [ref=e1139]: ₩32,941
+              - deletion [ref=e1140]: ₩56,000
+            - generic [ref=e1141]: ★ 4.8 · 리뷰 271
+      - button "VIEW MORE ↓" [active] [ref=e36] [cursor=pointer]
+  - contentinfo [ref=e37]:
+    - strong [ref=e38]: EDIT SELECT
+    - paragraph [ref=e39]: "상품 및 리뷰 데이터 출처: W Concept"
+    - paragraph [ref=e40]: 본 사이트는 W Concept 공식 사이트가 아니며 구매·결제·배송 서비스를 제공하지 않습니다.
+  - complementary "장바구니" [ref=e41]:
+    - generic [ref=e42]:
+      - heading "SHOPPING BAG" [level=2] [ref=e43]
+      - button "✕" [ref=e44] [cursor=pointer]
+    - paragraph [ref=e339]: 장바구니가 비어 있습니다.
+    - generic [ref=e46]:
+      - generic [ref=e47]:
+        - generic [ref=e48]: TOTAL
+        - strong [ref=e49]: ₩0
+      - button "CHECKOUT →" [disabled] [ref=e50] [cursor=pointer]
+      - paragraph [ref=e51]: 모의 주문이며 실제 결제되지 않습니다.
+  - iframe [ref=e52]:
+    - button "Powered by Netlify — build your own site" [ref=f1e3] [cursor=pointer]:
+      - generic [ref=f1e13]: Powered by Netlify

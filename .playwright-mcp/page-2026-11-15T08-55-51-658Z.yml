@@ -1,0 +1,331 @@
+- generic [ref=e1]:
+  - generic [ref=e2]: EDIT SELECT
+  - banner [ref=e3]:
+    - link "EDITSELECT" [ref=e4] [cursor=pointer]:
+      - /url: ./
+    - navigation [ref=e5]:
+      - button "ALL" [ref=e6] [cursor=pointer]
+      - button "CLOTHING" [ref=e7] [cursor=pointer]
+      - button "BAGS" [ref=e8] [cursor=pointer]
+      - button "SHOES" [ref=e9] [cursor=pointer]
+      - button "BEAUTY" [ref=e10] [cursor=pointer]
+    - generic [ref=e11]:
+      - button "검색" [ref=e12] [cursor=pointer]: ⌕
+      - button "BAG 1" [ref=e307] [cursor=pointer]
+  - main [ref=e14]:
+    - generic [ref=e15]:
+      - generic [ref=e16]:
+        - generic [ref=e17]: THE CURATED EDIT · 2026
+        - heading [level=1] [ref=e18]:
+          - text: Find your
+          - emphasis [ref=e19]: everyday
+          - text: favorite.
+        - paragraph [ref=e20]: 당신의 일상에 영감을 더하는 취향의 발견.지금 가장 사랑받는 아이템을 만나보세요.
+        - link "EXPLORE COLLECTION ↗" [ref=e21] [cursor=pointer]:
+          - /url: "#catalog"
+      - generic [ref=e22]: SELECTED FOR YOUSTYLE · OBJECT · BEAUTY
+    - generic [ref=e24]:
+      - generic [ref=e25]: ✦ CURATED COLLECTION
+      - generic [ref=e26]: ✦ EDITOR'S PICKS
+      - generic [ref=e27]: ✦ DISCOVER YOUR STYLE
+    - generic [ref=e28]:
+      - generic [ref=e30]:
+        - text: THE COLLECTION
+        - heading "Discover the edit." [level=2] [ref=e31]
+      - generic [ref=e32]:
+        - generic [ref=e246]:
+          - button "전체" [ref=e247] [cursor=pointer]
+          - button "의류" [ref=e248] [cursor=pointer]
+          - button "메이크업" [ref=e249] [cursor=pointer]
+          - button "가방" [ref=e250] [cursor=pointer]
+          - button "헤어&바디" [ref=e251] [cursor=pointer]
+          - button "신발" [ref=e252] [cursor=pointer]
+          - button "맨뷰티" [ref=e253] [cursor=pointer]
+          - button "아우터" [ref=e254] [cursor=pointer]
+          - button "하의" [ref=e255] [cursor=pointer]
+          - button "액세서리" [ref=e256] [cursor=pointer]
+          - button "간편식/디저트" [ref=e257] [cursor=pointer]
+          - button "가전/디지털" [ref=e258] [cursor=pointer]
+          - button "디바이스" [ref=e259] [cursor=pointer]
+          - button "스킨케어" [ref=e260] [cursor=pointer]
+          - button "잡화" [ref=e261] [cursor=pointer]
+        - generic [ref=e33]:
+          - textbox "상품 검색" [ref=e34]:
+            - /placeholder: 상품명 · 브랜드 검색
+          - combobox "정렬" [ref=e35]:
+            - option "인기순" [selected]
+            - option "낮은 가격순"
+            - option "높은 가격순"
+            - option "리뷰 많은순"
+      - paragraph [ref=e262]: 200 ITEMS
+      - generic [ref=e53]:
+        - article [ref=e54]:
+          - generic [ref=e55] [cursor=pointer]:
+            - img "(우먼)파인 캐시미어 100 홀가먼트 브이넥 니트 - 7 COLOR" [ref=e56]
+            - generic [ref=e57]: 42% OFF
+            - button "찜" [ref=e58]: ♡
+          - generic [ref=e59]:
+            - generic [ref=e60]: SUARE WOMEN
+            - generic [ref=e61] [cursor=pointer]: (우먼)파인 캐시미어 100 홀가먼트 브이넥 니트 - 7 COLOR
+            - generic [ref=e62]:
+              - strong [ref=e63]: ₩86,782
+              - deletion [ref=e64]: ₩150,000
+            - generic [ref=e65]: ★ 5.0 · 리뷰 41
+        - article [ref=e66]:
+          - generic [ref=e67] [cursor=pointer]:
+            - img "(우먼)파인 캐시미어 100 홀가먼트 니트- 13 COLOR" [ref=e68]
+            - generic [ref=e69]: 42% OFF
+            - button "찜" [ref=e70]: ♡
+          - generic [ref=e71]:
+            - generic [ref=e72]: SUARE WOMEN
+            - generic [ref=e73] [cursor=pointer]: (우먼)파인 캐시미어 100 홀가먼트 니트- 13 COLOR
+            - generic [ref=e74]:
+              - strong [ref=e75]: ₩86,782
+              - deletion [ref=e76]: ₩150,000
+            - generic [ref=e77]: ★ 5.0 · 리뷰 11
+        - article [ref=e78]:
+          - generic [ref=e79] [cursor=pointer]:
+            - img "플리츠 슬릿 레이온 스커트_charcoal" [ref=e80]
+            - generic [ref=e81]: 33% OFF
+            - button "찜" [ref=e82]: ♡
+          - generic [ref=e83]:
+            - generic [ref=e84]: OFF AND AWAY
+            - generic [ref=e85] [cursor=pointer]: 플리츠 슬릿 레이온 스커트_charcoal
+            - generic [ref=e86]:
+              - strong [ref=e87]: ₩79,212
+              - deletion [ref=e88]: ₩119,800
+            - generic [ref=e89]: ★ 5.0 · 리뷰 105
+        - article [ref=e90]:
+          - generic [ref=e91] [cursor=pointer]:
+            - img "LUNE FUR REVERSIBLE BOMBER_ASH KHAKI" [ref=e92]
+            - generic [ref=e93]: 27% OFF
+            - button "찜" [ref=e94]: ♡
+          - generic [ref=e95]:
+            - generic [ref=e96]: MangoManyPlease
+            - generic [ref=e97] [cursor=pointer]: LUNE FUR REVERSIBLE BOMBER_ASH KHAKI
+            - generic [ref=e98]:
+              - strong [ref=e99]: ₩215,878
+              - deletion [ref=e100]: ₩299,000
+            - generic [ref=e101]: ★ 0.0 · 리뷰 0
+        - article [ref=e102]:
+          - generic [ref=e103] [cursor=pointer]:
+            - img "[NEW컬러추가][단독] Oversized tweed jacket SW5SJ102_3color" [ref=e104]
+            - generic [ref=e105]: 42% OFF
+            - button "찜" [ref=e106]: ♡
+          - generic [ref=e107]:
+            - generic [ref=e108]: LOEUVRE
+            - generic [ref=e109] [cursor=pointer]: "[NEW컬러추가][단독] Oversized tweed jacket SW5SJ102_3color"
+            - generic [ref=e110]:
+              - strong [ref=e111]: ₩149,844
+              - deletion [ref=e112]: ₩259,000
+            - generic [ref=e113]: ★ 4.9 · 리뷰 924
+        - article [ref=e114]:
+          - generic [ref=e115] [cursor=pointer]:
+            - img "(우먼)파인 캐시미어 100 라운드 가디건 - 7 COLOR" [ref=e116]
+            - generic [ref=e117]: 42% OFF
+            - button "찜" [ref=e118]: ♡
+          - generic [ref=e119]:
+            - generic [ref=e120]: SUARE WOMEN
+            - generic [ref=e121] [cursor=pointer]: (우먼)파인 캐시미어 100 라운드 가디건 - 7 COLOR
+            - generic [ref=e122]:
+              - strong [ref=e123]: ₩94,304
+              - deletion [ref=e124]: ₩163,000
+            - generic [ref=e125]: ★ 5.0 · 리뷰 15
+        - article [ref=e126]:
+          - generic [ref=e127] [cursor=pointer]:
+            - img "라운드 슬림핏 니트 A라인 스커트 셋업 (XO4OW009L0)" [ref=e128]
+            - generic [ref=e129]: 61% OFF
+            - button "찜" [ref=e130]: ♡
+          - generic [ref=e131]:
+            - generic [ref=e132]: Bonispax
+            - generic [ref=e133] [cursor=pointer]: 라운드 슬림핏 니트 A라인 스커트 셋업 (XO4OW009L0)
+            - generic [ref=e134]:
+              - strong [ref=e135]: ₩37,905
+              - deletion [ref=e136]: ₩99,000
+            - generic [ref=e137]: ★ 4.7 · 리뷰 6
+        - article [ref=e138]:
+          - generic [ref=e139] [cursor=pointer]:
+            - img "Faux Leather Double Placket Blouson Zip-up Jumper SL6AM802-10" [ref=e140]
+            - generic [ref=e141]: 38% OFF
+            - button "찜" [ref=e142]: ♡
+          - generic [ref=e143]:
+            - generic [ref=e144]: LOEUVRE
+            - generic [ref=e145] [cursor=pointer]: Faux Leather Double Placket Blouson Zip-up Jumper SL6AM802-10
+            - generic [ref=e146]:
+              - strong [ref=e147]: ₩179,143
+              - deletion [ref=e148]: ₩289,000
+            - generic [ref=e149]: ★ 5.0 · 리뷰 2
+        - article [ref=e150]:
+          - generic [ref=e151] [cursor=pointer]:
+            - img "[듀오] 헤라 블랙 쿠션 파운데이션 15g*2개 (본품 +리필) +글로우 쿠션 미니 +아이코닉 베이스 툴킷 4종" [ref=e152]
+            - generic [ref=e153]: 19% OFF
+            - button "찜" [ref=e154]: ♡
+          - generic [ref=e155]:
+            - generic [ref=e156]: HERA
+            - generic [ref=e157] [cursor=pointer]: "[듀오] 헤라 블랙 쿠션 파운데이션 15g*2개 (본품 +리필) +글로우 쿠션 미니 +아이코닉 베이스 툴킷 4종"
+            - generic [ref=e158]:
+              - strong [ref=e159]: ₩59,755
+              - deletion [ref=e160]: ₩74,000
+            - generic [ref=e161]: ★ 4.9 · 리뷰 3,456
+        - article [ref=e162]:
+          - generic [ref=e163] [cursor=pointer]:
+            - img "[단독]NOA BAG 2COLORS" [ref=e164]
+            - generic [ref=e165]: 25% OFF
+            - button "찜" [ref=e166]: ♡
+          - generic [ref=e167]:
+            - generic [ref=e168]: MONOROW
+            - generic [ref=e169] [cursor=pointer]: "[단독]NOA BAG 2COLORS"
+            - generic [ref=e170]:
+              - strong [ref=e171]: ₩140,588
+              - deletion [ref=e172]: ₩189,000
+            - generic [ref=e173]: ★ 4.9 · 리뷰 606
+        - article [ref=e174]:
+          - generic [ref=e175] [cursor=pointer]:
+            - img "엘레강스 레이스 배색 새틴 민소매 (GQCLW001D)" [ref=e176]
+            - generic [ref=e177]: 66% OFF
+            - button "찜" [ref=e178]: ♡
+          - generic [ref=e179]:
+            - generic [ref=e180]: GGPX
+            - generic [ref=e181] [cursor=pointer]: 엘레강스 레이스 배색 새틴 민소매 (GQCLW001D)
+            - generic [ref=e182]:
+              - strong [ref=e183]: ₩19,950
+              - deletion [ref=e184]: ₩59,000
+            - generic [ref=e185]: ★ 4.9 · 리뷰 349
+        - article [ref=e186]:
+          - generic [ref=e187] [cursor=pointer]:
+            - img "[민하PICK][단독] TLT Satchel M (TLT 사첼 미듐)_3colors" [ref=e188]
+            - generic [ref=e189]: 15% OFF
+            - button "찜" [ref=e190]: ♡
+          - generic [ref=e191]:
+            - generic [ref=e192]: vunque
+            - generic [ref=e193] [cursor=pointer]: "[민하PICK][단독] TLT Satchel M (TLT 사첼 미듐)_3colors"
+            - generic [ref=e194]:
+              - strong [ref=e195]: ₩301,750
+              - deletion [ref=e196]: ₩355,000
+            - generic [ref=e197]: ★ 4.9 · 리뷰 12
+        - article [ref=e198]:
+          - generic [ref=e199] [cursor=pointer]:
+            - img "[단독]베베앙 K8 82gsm 프리미엄 엠보싱 물티슈 캡형 70매 20팩" [ref=e200]
+            - generic [ref=e201]: 77% OFF
+            - button "찜" [ref=e202]: ♡
+          - generic [ref=e203]:
+            - generic [ref=e204]: Bebeen
+            - generic [ref=e205] [cursor=pointer]: "[단독]베베앙 K8 82gsm 프리미엄 엠보싱 물티슈 캡형 70매 20팩"
+            - generic [ref=e206]:
+              - strong [ref=e207]: ₩17,640
+              - deletion [ref=e208]: ₩79,800
+            - generic [ref=e209]: ★ 5.0 · 리뷰 288
+        - article [ref=e210]:
+          - generic [ref=e211] [cursor=pointer]:
+            - img "[단독]Davie 데이비 메리제인 스퀘어토 플랫슈즈(2way)_F359_3colors_1cm_2cm_3cm_4.5cm" [ref=e212]
+            - generic [ref=e213]: 46% OFF
+            - button "찜" [ref=e214]: ♡
+          - generic [ref=e215]:
+            - generic [ref=e216]: AVISPA
+            - generic [ref=e217] [cursor=pointer]: "[단독]Davie 데이비 메리제인 스퀘어토 플랫슈즈(2way)_F359_3colors_1cm_2cm_3cm_4.5cm"
+            - generic [ref=e218]:
+              - strong [ref=e219]: ₩52,696
+              - deletion [ref=e220]: ₩99,000
+            - generic [ref=e221]: ★ 4.9 · 리뷰 2,509
+        - article [ref=e222]:
+          - generic [ref=e223] [cursor=pointer]:
+            - img "BANT V KNIT_6COLORS" [ref=e224]
+            - generic [ref=e225]: 27% OFF
+            - button "찜" [ref=e226]: ♡
+          - generic [ref=e227]:
+            - generic [ref=e228]: MangoManyPlease
+            - generic [ref=e229] [cursor=pointer]: BANT V KNIT_6COLORS
+            - generic [ref=e230]:
+              - strong [ref=e231]: ₩85,918
+              - deletion [ref=e232]: ₩119,000
+            - generic [ref=e233]: ★ 5.0 · 리뷰 9
+        - article [ref=e234]:
+          - generic [ref=e235] [cursor=pointer]:
+            - img "(우먼)코튼 캐시 브이넥 니트 - 4 COLOR" [ref=e236]
+            - generic [ref=e237]: 48% OFF
+            - button "찜" [ref=e238]: ♡
+          - generic [ref=e239]:
+            - generic [ref=e240]: SUARE WOMEN
+            - generic [ref=e241] [cursor=pointer]: (우먼)코튼 캐시 브이넥 니트 - 4 COLOR
+            - generic [ref=e242]:
+              - strong [ref=e243]: ₩37,192
+              - deletion [ref=e244]: ₩72,000
+            - generic [ref=e245]: ★ 4.9 · 리뷰 148
+      - button "VIEW MORE ↓" [ref=e36] [cursor=pointer]
+  - contentinfo [ref=e37]:
+    - strong [ref=e38]: EDIT SELECT
+    - paragraph [ref=e39]: "상품 및 리뷰 데이터 출처: W Concept"
+    - paragraph [ref=e40]: 본 사이트는 W Concept 공식 사이트가 아니며 구매·결제·배송 서비스를 제공하지 않습니다.
+  - complementary "장바구니" [ref=e41]:
+    - generic [ref=e42]:
+      - heading "SHOPPING BAG" [level=2] [ref=e43]
+      - button "✕" [ref=e44] [cursor=pointer]
+    - generic [ref=e309]:
+      - strong [ref=e310]: (우먼)파인 캐시미어 100 홀가먼트 브이넥 니트 - 7 COLOR
+      - paragraph [ref=e311]: ₩86,782
+      - generic [ref=e312]:
+        - button "−" [ref=e313] [cursor=pointer]
+        - text: "1"
+        - button "+" [ref=e314] [cursor=pointer]
+    - generic [ref=e46]:
+      - generic [ref=e47]:
+        - generic [ref=e48]: TOTAL
+        - strong [ref=e49]: ₩86,782
+      - button "CHECKOUT →" [ref=e50] [cursor=pointer]
+      - paragraph [ref=e51]: 모의 주문이며 실제 결제되지 않습니다.
+  - dialog "상품 상세" [ref=e265]:
+    - button "✕" [ref=e266] [cursor=pointer]
+    - generic [ref=e267]:
+      - generic [ref=e268]:
+        - img "(우먼)파인 캐시미어 100 홀가먼트 브이넥 니트 - 7 COLOR" [ref=e269]
+        - generic [ref=e270]:
+          - text: SUARE WOMEN
+          - heading "(우먼)파인 캐시미어 100 홀가먼트 브이넥 니트 - 7 COLOR" [level=2] [ref=e271]
+          - generic [ref=e272]:
+            - text: ₩86,782
+            - deletion [ref=e273]: ₩150,000
+          - paragraph [ref=e274]: ★ 4.95 · 리뷰 41개
+          - generic [ref=e275]: "카테고리: 의류 / 니트 / 캐시미어상품 ID: 309050097이 상품은 수업용 데모 상품입니다."
+          - button "ADD TO BAG →" [active] [ref=e276] [cursor=pointer]
+      - generic [ref=e277]:
+        - heading "CUSTOMER REVIEWS (8개 표시)" [level=3] [ref=e278]
+        - generic [ref=e279]:
+          - strong [ref=e280]: ★ 5 / 5
+          - text: 2026-10-17
+          - paragraph [ref=e281]: 작년에 수아레 니트 사고 마음에 들어서 올해도 구입합니다.
+          - img "리뷰 이미지" [ref=e282]
+        - generic [ref=e283]:
+          - strong [ref=e284]: ★ 5 / 5
+          - text: 2026-10-17
+          - paragraph [ref=e285]: 단독으로 입어도 따갑지 않고 부들부들 좋아요!! 딴색도 사고싶어요
+          - img "리뷰 이미지" [ref=e286]
+        - generic [ref=e287]:
+          - strong [ref=e288]: ★ 5 / 5
+          - text: 2026-10-17
+          - paragraph [ref=e289]: 너무너무 최고예요!!!부들부들 감촉!!최고봉!!!
+        - generic [ref=e290]:
+          - strong [ref=e291]: ★ 5 / 5
+          - text: 2026-10-17
+          - paragraph [ref=e292]: 원단 좋아요---- 한사이즈 크개구매햤어요
+        - generic [ref=e293]:
+          - strong [ref=e294]: ★ 5 / 5
+          - text: 2026-10-17
+          - paragraph [ref=e295]: 너무 부드럽고 몸에 착감기네요 셔츠 겉에 입어줘도 이쁘고 레이스나스랑도 이뻐요~
+        - generic [ref=e296]:
+          - strong [ref=e297]: ★ 5 / 5
+          - text: 2026-10-17
+          - paragraph [ref=e298]: 브이넥 찾다가 구매했는데 넘 맘에들어용 나이들수록 목답답한거 열올라서 입기힘든데 브이넥이 좋은것같아요 생각보다 파임 깊지만 그래서 레이어드하기 좋아요^^
+          - img "리뷰 이미지" [ref=e299]
+        - generic [ref=e300]:
+          - strong [ref=e301]: ★ 5 / 5
+          - text: 2026-10-17
+          - paragraph [ref=e302]: 소재도 좋고 핏도 너무 루즈하거나 타이트하지 않아 딱 좋아요 좀 부해보이는 느낌이 있지만 제 몸이 문제인걸로ㅠㅠ 옷은 죄가 없어요 ~ 나시에 레이어드하니 가을 분위기 확 나네요
+        - generic [ref=e303]:
+          - strong [ref=e304]: ★ 5 / 5
+          - text: 2026-10-17
+          - paragraph [ref=e305]: 너무 크지도 않고 길지도 않은 적당한 브이넥 니트 찾고있었는데 딱이에요!! 입었을 때 부들부들해서 느낌이 너무 좋아요!!&gt;&lt;
+          - img "리뷰 이미지" [ref=e306]
+  - status [ref=e315]: 장바구니에 담았습니다.
+  - iframe [ref=e52]:
+    - button "Powered by Netlify — build your own site" [ref=f1e3] [cursor=pointer]:
+      - generic [ref=f1e13]: Powered by Netlify
