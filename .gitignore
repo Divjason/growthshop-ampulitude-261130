@@ -1,4 +1,21 @@
+# Cursor MCP Configuration
+.cursor/mcp.json
+
+# Environment Variables
 .env
-credentials.json
+.env.*
+!.env.example
+
+# Python Virtual Environment
+.venv/
+
+# Python Cache
+__pycache__/
+
+# Node.js
 node_modules/
-.DS_Store
+
+# Google API Credentials
+credentials.json
+service-account.json
+token.json
