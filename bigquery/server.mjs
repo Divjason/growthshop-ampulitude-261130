@@ -8,6 +8,7 @@ import { z } from "zod";
 
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js";
+import { JWT, OAuth2Client } from "google-auth-library";
 
 // --------------------------------------------------
 // 기본 설정
@@ -40,10 +41,55 @@ const defaultLocation = process.env.BIGQUERY_LOCATION || "US";
 // BigQuery Client
 // --------------------------------------------------
 
+// --------------------------------------------------
+// Google OAuth 인증 설정
+// --------------------------------------------------
+
+const scopes = [
+  "https://www.googleapis.com/auth/cloud-platform",
+  "https://www.googleapis.com/auth/bigquery",
+  "https://www.googleapis.com/auth/drive",
+];
+
+// 1. 서비스 계정 인증 클라이언트 직접 생성
+const authClient = new JWT({
+  email: credentials.client_email,
+  key: credentials.private_key,
+  scopes,
+});
+
+// 2. 자체 서명 JWT Access 방식 비활성화
+authClient.useJWTAccessWithScope = false;
+
+// 3. OAuth Access Token 발급
+const tokenData = await authClient.authorize();
+
+if (!tokenData.access_token) {
+  throw new Error("OAuth Access Token 발급 실패");
+}
+
+// 4. 실제 발급된 Scope 검증
+const tokenInfo = await new OAuth2Client().getTokenInfo(tokenData.access_token);
+
+if (!tokenInfo.scopes.includes("https://www.googleapis.com/auth/drive")) {
+  throw new Error("Google Drive OAuth Scope 누락");
+}
+
+console.error("[AUTH] OAuth Access Token 발급 성공");
+console.error("[AUTH] Service Account:", credentials.client_email);
+console.error("[AUTH] Granted Scopes:", tokenInfo.scopes);
+
+// --------------------------------------------------
+// BigQuery Client
+// --------------------------------------------------
+
 const bigquery = new BigQuery({
   projectId,
-  keyFilename: credentialsPath,
+  authClient,
 });
+
+// SDK 초기화 이후에도 자체 서명 방식 비활성화
+authClient.useJWTAccessWithScope = false;
 
 // --------------------------------------------------
 // MCP Server

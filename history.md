@@ -122,3 +122,43 @@
   - Monthly_Performance: https://docs.google.com/spreadsheets/d/1RLpiM_OvL4tdGKkI0LYY5MxpZj-1-1M9sxtKAfhpYKo/edit#gid=370825162
   - Quarterly_Performance: https://docs.google.com/spreadsheets/d/1RLpiM_OvL4tdGKkI0LYY5MxpZj-1-1M9sxtKAfhpYKo/edit#gid=631586657
 - **오류 및 미완료 사항:** 첫 기록에서 2026-04-17 결제수수료가 4,138원으로 들어갔고, 2026-06-28~2026-09-15 80행이 비어 있었다. 둘 다 같은 MCP 도구로 고친 뒤 재검증했다. 최종 셀 차이는 0이다. 기존 8개 탭은 수정하지 않았다.
+
+---
+
+## 2026-12-06 11:56–12:02 — 사업실적 BigQuery 분석
+
+- **작업 단계:** Business Problem Definition. 월·분기 실적과 이익 구조의 변화를 집계. 전략 문안은 쓰지 않음.
+- **작업 목적:** 최근 1년 사업실적에서 매출·영업이익, 방문자·구매 전환율, 원가율·영업이익률, 광고비·판매관리비, 취소·반품률, Q1 대비 Q4 변화를 본다.
+- **활용한 MCP 및 도구:** BigQuery MCP `list_datasets`, `list_tables`, `get_table_schema`, `preview_table`, `run_query`. Google Sheets MCP `gsheets_read_range`. 외부 테이블 조회가 Drive 자격 증명에서 막혀, 같은 서비스 계정으로 BigQuery load job을 실행해 네이티브 테이블을 만들었다. `dry_run_query`는 잡 메타데이터 조회로 실패했고 분석 수치에는 쓰지 않았다.
+- **수행 내용:** 프로젝트 `growthmarketing-261122-psj`, 리전 US. `growth_marketing.daily_sales`는 Google Sheets `Daily_Performance!A:Z` 외부 테이블이고 조회가 거부됐다. `data/일별실적.csv` 365행을 `marketing_lab.daily_performance`에 적재했다. 정의식 차이 0을 확인한 뒤 `data/business_analysis.sql`의 기간 합계 쿼리를 MCP로 실행했다. 비율은 일별 비율의 평균이 아니라 분자 합 / 분모 합이다. 사업분기는 2025-11부터 3개월씩이다.
+- **주요 분석 결과:**
+  - 연간 순매출 621,354,896원, 영업이익 127,232,568원, 영업이익률 20.48%, 방문자 368,009, 주문 6,915, 전환율 1.879%, 원가율 52.24%, 취소·반품률 14.29%.
+  - Q1 대비 Q4는 방문자 +26.3%, 주문 −38.4%, 전환율 2.592% → 1.265%, 순매출 −45.2%, 영업이익 −86.6%, 이익률 28.80% → 7.03%, 원가율 49.68% → 55.54%, 광고비 +28.8%, 판매관리비 −4.6%, 취소·반품률 10.88% → 18.41%.
+  - 영업이익 감소 50,651,193원 = 순매출 감소 91,717,542원 − 매출원가 감소 39,036,326원 − 판매관리비 감소 2,030,023원. 적자 22일 중 21일이 Q4이고 14일이 2026-10이다.
+- **생성된 파일 및 URL:**
+  - `data/business_analysis.sql`
+  - `outputs/03_business_analysis.md`
+  - BigQuery `growthmarketing-261122-psj.marketing_lab.daily_performance` (365행)
+  - 시트: https://docs.google.com/spreadsheets/d/1RLpiM_OvL4tdGKkI0LYY5MxpZj-1-1M9sxtKAfhpYKo/edit#gid=1538777820
+  - 사이트: https://growthshop-psj.netlify.app/
+- **오류 및 미완료 사항:** `growth_marketing.daily_sales`는 Drive 자격 증명이 없어 그대로 두었다. 분석은 네이티브 테이블로 완료했다. 2025-11-01과 2026-10-31은 시트 값과 일치한다. 광고·할인·상품 구성의 인과는 분리하지 않았다.
+
+---
+
+## 2026-12-06 12:36–12:38 — 사업실적 BigQuery 재집계
+
+- **작업 단계:** Business Problem Definition. 월·분기 실적과 이익 구조의 변화를 다시 집계. 전략 문안은 쓰지 않음.
+- **작업 목적:** 최근 1년 사업실적에서 매출·영업이익, 방문자·구매 전환율, 원가율·영업이익률, 광고비·판매관리비, 취소·반품률, Q1 대비 Q4 변화를 BigQuery에서 다시 확인한다.
+- **활용한 MCP 및 도구:** BigQuery MCP `list_datasets`, `list_tables`, `get_table_schema`, `run_query`. Google Sheets MCP `gsheets_read_range`. `dry_run_query`, `create_table`, `insert_rows`는 호출하지 않았다.
+- **수행 내용:** 프로젝트 `growthmarketing-261122-psj`, 리전 US. 데이터셋 4개 중 실적 테이블은 `growth_marketing.daily_sales`, `growth_marketing_261206.daily_sales`(둘 다 EXTERNAL), `marketing_lab.daily_performance`(TABLE, 365행)다. 외부 테이블 두 개는 Drive 자격 증명 거부로 조회가 거부됐다. 네이티브 테이블에서 정의식 점검과 연·월·분기 합계를 실행했다. 비율은 분자 합 / 분모 합이다. 사업분기는 2025-11부터 3개월씩이다. 시트 시작일·종료일과 분기 방문자·주문·순매출·광고비·판매관리비·영업이익을 BigQuery 합계와 비교했다.
+- **주요 분석 결과:**
+  - 정의식 차이 0, 365일, 2025-11-01~2026-10-31. 연간 순매출 621,354,896원, 영업이익 127,232,568원, 영업이익률 20.48%, 방문자 368,009, 주문 6,915, 전환율 1.879%, 원가율 52.24%, 취소·반품률 14.29%.
+  - Q1 대비 Q4는 방문자 +26.3%, 주문 −38.4%, 전환율 2.592% → 1.265%, 순매출 −45.2%, 영업이익 −86.6%, 이익률 28.80% → 7.03%, 원가율 49.68% → 55.54%, 광고비 +28.8%, 판매관리비 −4.6%, 취소·반품률 10.88% → 18.41%.
+  - 시트 분기 4행과 BigQuery 분기 합계는 같다. 2025-11-01 영업이익 678,129원, 2026-10-31 영업이익 121,399원.
+- **생성된 파일 및 URL:**
+  - `data/business_analysis.sql`
+  - `outputs/03_business_analysis.md`
+  - BigQuery `growthmarketing-261122-psj.marketing_lab.daily_performance` (365행, 이번 실행에서 다시 적재하지 않음)
+  - 시트: https://docs.google.com/spreadsheets/d/1RLpiM_OvL4tdGKkI0LYY5MxpZj-1-1M9sxtKAfhpYKo/edit#gid=1538777820
+  - 사이트: https://growthshop-psj.netlify.app/
+- **오류 및 미완료 사항:** `growth_marketing.daily_sales`와 `growth_marketing_261206.daily_sales`는 Drive 자격 증명이 없어 조회하지 못했다. 외부 테이블은 수정하지 않았다. 광고·할인·상품 구성의 인과는 분리하지 않았다.
