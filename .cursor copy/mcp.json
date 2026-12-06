@@ -1,0 +1,78 @@
+{
+  "mcpServers": {
+    "MetaAds": {
+      "url": "https://meta-ads.mcp.pipeboard.co/"
+    },
+    "Playwright": {
+      "command": "npx",
+      "args": ["-y", "@playwright/mcp@latest"]
+    },
+    "GoogleSheets": {
+      "command": "node",
+      "args": [
+        "/Users/admin/Downloads/growth-marketing-261115-master-2/google-sheets-mcp/server.mjs"
+      ]
+    },
+    "GoogleForms": {
+      "command": "node",
+      "args": [
+        "/Users/admin/Downloads/growth-marketing-261115-master-2/google-forms-mcp/server.mjs"
+      ]
+    },
+    "Notion": {
+      "url": "https://mcp.notion.com/mcp"
+    },
+    "Slack": {
+      "url": "https://mcp.slack.com/mcp"
+    },
+    "FFmpeg": {
+      "command": "/Users/admin/Downloads/growth-marketing-261115-master-2/ffmpeg-mcp-server/.venv/bin/python",
+      "args": [
+        "/Users/admin/Downloads/growth-marketing-261115-master-2/ffmpeg-mcp-server/server.py"
+      ],
+      "env": {
+        "FFMPEG_EXECUTABLE": "/opt/homebrew/Cellar/ffmpeg/8.1/bin/ffmpeg"
+      }
+    },
+    "Shotstack": {
+      "url": "https://mcp.shotstack.io/"
+    },
+    "Git": {
+      "command": "uvx",
+      "args": [
+        "mcp-server-git",
+        "--repository",
+        "/Users/admin/Downloads/growth-marketing-261115-master-2"
+      ]
+    },
+    "Github": {
+      "url": "https://api.githubcopilot.com/mcp/",
+      "headers": {
+        "Authorization": ""
+      }
+    },
+    "BigQuery": {
+      "command": "node",
+      "args": [
+        "/Users/admin/Downloads/growth-marketing-261115-master-2/bigquery/server.mjs"
+      ],
+      "env": {
+        "GOOGLE_APPLICATION_CREDENTIALS": "/Users/admin/Downloads/growth-marketing-261115-master-2/google-sheets-mcp/credentials.json",
+        "GOOGLE_CLOUD_PROJECT": "growthmarketing-261122-psj",
+        "BIGQUERY_LOCATION": "US"
+      }
+    },
+    "Pandas": {
+      "command": "/Users/admin/Downloads/growth-marketing-261115-master-2/pandas-plotly-mcp/.venv/bin/python",
+      "args": [
+        "/Users/admin/Downloads/growth-marketing-261115-master-2/pandas-plotly-mcp/pandas_server.py"
+      ]
+    },
+    "Plotly": {
+      "command": "/Users/admin/Downloads/growth-marketing-261115-master-2/pandas-plotly-mcp/.venv/bin/python",
+      "args": [
+        "/Users/admin/Downloads/growth-marketing-261115-master-2/pandas-plotly-mcp/plotly_server.py"
+      ]
+    }
+  }
+}
